@@ -4,7 +4,7 @@ Repérer, écouter, orienter.
 
 Au programme
 • Le parcours éducatif de santé
-• Le cesce : L'instance de la prévention
+• Le CESCE : L'instance de la prévention
 • Les conduites à risque : Repères pour agir
 • Le CPE n'est pas un soignant
 • Construire le programme du CESCE
