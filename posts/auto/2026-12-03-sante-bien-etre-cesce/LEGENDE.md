@@ -1,3 +1,26 @@
-Santé et bien-être : repérer, écouter, orienter. Le parcours éducatif de santé, le CESCE (le CPE en est membre de droit), l'EVARS, les compétences psychosociales, les conduites à risque et les réponses de l'établissement, sans jamais laisser seul un élève en danger (15 en urgence, 3114). Le rôle du CPE : coordonner la prévention (C3), repérer et orienter (M3, C5), alerter (CC6), agir sur les conditions de vie (C1). Piège classique : se poser en thérapeute ou garder une confidence de danger. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 18 de Prep'CPE, avec le quiz et une situation de jury. Dans ton établissement, quelle action de prévention aimerais-tu voir reconduite chaque année ? Dis-le en commentaire. Lien en bio.
+📚 Santé et bien-être
+
+Repérer, écouter, orienter.
+
+Au programme
+• Le parcours éducatif de santé
+• Le cesce : L'instance de la prévention
+• Les conduites à risque : Repères pour agir
+• Le CPE n'est pas un soignant
+• Construire le programme du CESCE
+
+🎯 Le rôle du CPE
+• Coordonner avec le CESCE le parcours éducatif de santé et les actions de prévention (C3)
+• Repérer les signes de mal-être et orienter (M3, C5)
+• Alerter sans délai, respecter le secret médical (CC6) ; agir sur rythmes, bruit, espaces (C1)
+
+⚠️ Piège classique
+Se poser en thérapeute ou garder une confidence de danger.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 18 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Dans ton établissement, quelle action de prévention aimerais-tu voir reconduite chaque année ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #santementale #cesce #prevention

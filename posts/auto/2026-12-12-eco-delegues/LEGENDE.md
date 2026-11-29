@@ -1,3 +1,26 @@
-Transition écologique et éco-délégués : un sujet émergent des écrits, et un classique des oraux. Le cadre (loi Climat et résilience, circulaire du 27 août 2019), la démarche E3D et ses trois niveaux de label, des actions concrètes, l'équilibre entre éduquer et militer, et la démarche pour faire vivre les éco-délégués. Le rôle du CPE : élection et formation des éco-délégués (C6), démarche E3D via le CESCE (C3), actions sur les espaces (C1), collectivité et associations (CC13). Piège classique : réduire l'EDD aux petits gestes. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 30 de Prep'CPE, avec le quiz et une situation de jury. Quel projet écologique réaliste proposerais-tu à des éco-délégués ? Dis-le en commentaire. Lien en bio.
+📚 Transition écologique et éco-délégués
+
+Un sujet émergent des écrits, et un classique des oraux.
+
+Au programme
+• Le cadre : Ce que disent les textes
+• La démarche e3d : Un établissement engagé
+• Des actions : Ce que ça donne
+• Un équilibre : Éduquer, pas militer
+• Faire vivre les éco-délégués
+
+🎯 Le rôle du CPE
+• Organiser l'élection et la formation des éco-délégués (C6) ; porter la démarche E3D via le CESCE (C3)
+• Agir sur les espaces : cour, self, déchets (C1) ; mobiliser collectivité et associations (CC13)
+• Si les éco-délégués se découragent : expliquer un refus, chercher une alternative, redonner du pouvoir d'agir
+
+⚠️ Piège classique
+Réduire l'EDD aux petits gestes.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 30 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Quel projet écologique réaliste proposerais-tu à des éco-délégués ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #ecodelegues #developpementdurable

@@ -1,3 +1,23 @@
-Numérique, écrans, réseaux sociaux, IA : un sujet d'actualité très probable aux écrits comme aux oraux. Le cadre du téléphone portable, le cadre d'usage de l'IA du 14 juin 2025, le cyberharcèlement (délit de harcèlement scolaire), les bons réflexes (3018, Pharos, preuves, plainte), ce qu'on ne fait jamais (fouiller un téléphone, faire circuler des images intimes) et les données personnelles. Le rôle du CPE : utiliser et expliquer l'ENT (CC9), faire appliquer les règles (C2), protéger les données et signaler (CC6), inscrire le numérique dans le projet (C3). Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 28 de Prep'CPE, avec le quiz et une situation de jury. Dans ton établissement, comment est appliquée la règle sur le téléphone portable ? Dis-le en commentaire. Lien en bio.
+📚 Numérique, écrans, réseaux sociaux, IA
+
+Un sujet d'actualité très probable aux écrits comme aux oraux.
+
+Au programme
+• Le cadre : Téléphone et IA
+• Cyberharcèlement : Une forme de harcèlement
+• Les réflexes : Que faire ?
+• Attention : Ce qu'on ne fait pas
+• Données et médias : RGPD et EMI
+
+🎯 Le rôle du CPE
+• Utiliser l'ENT et le logiciel de vie scolaire, éduquer aux usages (CC9)
+• Faire appliquer les règles et traiter le cyberharcèlement (C2) ; protéger les données, signaler (CC6)
+• Inscrire l'éducation au numérique dans le projet et le CESCE (C3)
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 28 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Dans ton établissement, comment est appliquée la règle sur le téléphone portable ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #numerique #cyberharcelement #ia

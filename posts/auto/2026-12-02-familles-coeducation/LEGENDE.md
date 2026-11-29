@@ -1,3 +1,26 @@
-Parents et école : droits, autorité parentale, confiance. Les parents sont membres de la communauté éducative (art. L. 111-4), les deux parents séparés reçoivent les mêmes informations sauf décision de justice, aller vers les familles éloignées de l'école (OEPRE, interprète, espaces parents), le dossier de l'élève et le RGPD, et la démarche pour un entretien avec une famille en colère. Le rôle du CPE : dialoguer et associer (M4, CC12), respecter le cadre (CC2), écrire clairement (CC7). Piège classique : ne contacter les familles qu'en cas de problème. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 24 de Prep'CPE, avec le quiz et une situation de jury. Dans ton établissement, quelle bonne nouvelle pourrais-tu annoncer à une famille cette semaine ? Dis-le en commentaire. Lien en bio.
+📚 Parents et école
+
+Droits, autorité parentale, confiance.
+
+Au programme
+• Le principe : Des partenaires
+• L'autorité parentale : Parents séparés
+• Les familles éloignées : Aller vers elles
+• Le dossier : Dossier de l'élève et RGPD
+• Un entretien avec une famille en colère
+
+🎯 Le rôle du CPE
+• Accueillir, informer, associer les familles au suivi de leur enfant (M4, CC12)
+• Respecter l'autorité parentale, les droits d'information de chaque parent et le RGPD (CC2)
+• Écrire aux familles de façon claire, sans jargon (CC7)
+
+⚠️ Piège classique
+Ne contacter les familles qu'en cas de problème.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 24 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Dans ton établissement, quelle bonne nouvelle pourrais-tu annoncer à une famille cette semaine ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #coeducation #parents #familles

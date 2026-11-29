@@ -1,3 +1,25 @@
-Animer l'équipe de vie scolaire : une question de management très fréquente à l'oral. Qui compose l'équipe, le statut des AED (contrats de trois ans, six ans maximum, CDI possible ensuite), le piège du service civique (jamais en substitution d'un emploi), les leviers d'animation et la démarche pour accueillir un nouvel AED. Le rôle du CPE : animer l'équipe (M7), construire emplois du temps, protocoles et projet de service (C4), coopérer (CC10), former (CC14). Piège classique : se dire supérieur hiérarchique, c'est le chef d'établissement. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 27 de Prep'CPE, avec le quiz et une situation de jury. Quel est le premier conseil que tu donnerais à un nouvel AED ? Dis-le en commentaire. Lien en bio.
+📚 Animer l'équipe de vie scolaire
+
+Une question de management très fréquente à l'oral.
+
+Au programme
+• Qui est qui : L'équipe de vie scolaire
+• Les aed : Leur statut
+• Le service civique : Le piège fréquent
+• Les leviers : Animer, concrètement
+• La démarche : Accueillir un nouvel AED
+
+🎯 Le rôle du CPE
+• Animer l'équipe (M7), construire emplois du temps, protocoles et projet de service (C4)
+• Coopérer au sein d'une équipe (CC10) ; former et se former (CC14)
+
+⚠️ Piège classique
+Se dire supérieur hiérarchique, c'est le chef d'établissement.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 27 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Quel est le premier conseil que tu donnerais à un nouvel AED ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #aed #management #equipe

@@ -1,3 +1,26 @@
-Orientation : qui décide, et que fait le CPE ? Le parcours Avenir, le partage entre l'État (orientation, affectation) et la Région (information), la procédure aux paliers (avis du conseil de classe, décision motivée du chef d'établissement, appel devant la commission d'appel), les étapes jusqu'à Parcoursup, les inégalités sociales et de genre. Le rôle du CPE : contribuer aux parcours (C7), participer au conseil de classe et accompagner les familles (CC5, CC12), faire le lien entre comportement, assiduité et projet (M3, C5). Piège classique : confondre le rôle du CPE avec celui du PsyEN. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 23 de Prep'CPE, avec le quiz et une situation de jury. Dans ton établissement, quelle famille aurait le plus besoin qu'on lui explique la procédure d'appel ? Dis-le en commentaire. Lien en bio.
+📚 Orientation
+
+Qui décide, et que fait le CPE ?
+
+Au programme
+• Le principe : Éduquer à l'orientation
+• Aux paliers : fin de 3e, fin de 2de
+• Les étapes : Du collège au post-bac
+• Les inégalités : Autocensure et stéréotypes
+• Quand le projet ne correspond pas à l'avis
+
+🎯 Le rôle du CPE
+• Contribuer au parcours Avenir et aux autres parcours éducatifs (C7)
+• Participer au conseil de classe, conduire des entretiens, aider les familles à comprendre les procédures (CC5)
+• Faire le lien entre comportement, assiduité, engagement et projet (M3, C5) ; accompagner les familles éloignées de l'école (CC12)
+
+⚠️ Piège classique
+Confondre le rôle du CPE avec celui du PsyEN.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 23 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Dans ton établissement, quelle famille aurait le plus besoin qu'on lui explique la procédure d'appel ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #orientation #parcoursup #parcoursavenir

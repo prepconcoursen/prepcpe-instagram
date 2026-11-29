@@ -1,3 +1,25 @@
-Une lecture de la bibliographie 2026 : L'école peut-elle sauver la démocratie ?, de Marie Duru-Bellat et François Dubet (Seuil, 2020). Les trois promesses de la massification et leur bilan nuancé, la distillation continue, ce que l'établissement fait (ou défait) aux inégalités, l'échec vécu comme épreuve personnelle, et les nuances à garder à l'écrit. Le rôle du CPE : accompagner l'orientation, repérer le décrochage, faire vivre les instances d'élèves, veiller aux biais dans les sanctions, associer les familles éloignées. Chiffres à vérifier dans le livre avant de les citer. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Selon toi, où l'établissement peut-il le plus réduire les inégalités ? Dis-le en commentaire. Lien en bio.
+📖 Bibliographie 2026
+
+L'école peut-elle sauver la démocratie ?, de Marie Duru-Bellat et François Dubet (Seuil, 2020).
+
+Au programme
+• Trois promesses tenues à moitié
+• Démocratiser ? : La distillation continue
+• L'école n'est pas neutre : Ce que fait l'établissement
+• Une épreuve personnelle : L'échec, vécu seul
+• Nuancer : Ne pas conclure trop vite
+
+🎯 Le rôle du CPE
+• Accompagner l'orientation pour éviter l'orientation par l'échec ; repérer le décrochage
+• Faire vivre les instances d'élèves (C6) ; veiller aux biais dans les décisions de sanction (C2)
+• Associer les familles éloignées de l'école (CC12)
+
+🔎 Chiffres, dates et formules à vérifier dans le livre avant de les citer en copie.
+
+📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.
+
+💬 Selon toi, où l'établissement peut-il le plus réduire les inégalités ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #dubet #inegalites

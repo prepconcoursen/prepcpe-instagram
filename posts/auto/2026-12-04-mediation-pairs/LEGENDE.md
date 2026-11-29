@@ -1,3 +1,25 @@
-Médiation par les pairs : quand elle aide, quand elle ne convient pas. Des élèves formés aident deux élèves en conflit à trouver eux-mêmes une solution (volontariat, confidentialité, neutralité), adaptée aux disputes entre élèves de force égale, inadaptée au harcèlement et aux violences graves. Les autres dispositifs de participation (ambassadeurs pHARe, tutorat, éco-délégués), les conditions de réussite et la démarche pour l'installer. Le rôle du CPE : former les élèves (C6), articuler avec la règle (C2), réduire les tensions du quotidien (M6). Piège classique : proposer la médiation à une victime de harcèlement. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Tout est dans la fiche 12 de Prep'CPE, avec le quiz et une situation de jury. Dans ton établissement, quel conflit du quotidien se prêterait le mieux à une médiation entre élèves ? Dis-le en commentaire. Lien en bio.
+📚 Médiation par les pairs
+
+Quand elle aide, quand elle ne convient pas.
+
+Au programme
+• Le principe : Des élèves formés
+• Autres formes de participation
+• Les conditions : Pour que ça tienne
+• La démarche : Installer la médiation
+
+🎯 Le rôle du CPE
+• Former des élèves médiateurs, tuteurs, ambassadeurs (C6)
+• Articuler la médiation avec le règlement intérieur et la réponse disciplinaire (C2)
+• Développer des dispositifs qui réduisent les tensions du quotidien (M6)
+
+⚠️ Piège classique
+Proposer la médiation à une victime de harcèlement.
+
+📌 Enregistre ce post pour tes révisions : toutes celles et ceux qui préparent le concours retrouvent la fiche 12 de Prep'CPE, avec le quiz et une situation de jury.
+
+💬 Dans ton établissement, quel conflit du quotidien se prêterait le mieux à une médiation entre élèves ? Dis-le en commentaire.
+
+👉 Lien en bio.
 
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #mediation #climatscolaire #participation
