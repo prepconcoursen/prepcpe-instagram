@@ -69,6 +69,11 @@ Teste ta semaine :
 #concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #quiz #bilan""",
 }
 def cap(x): return x[0].upper() + x[1:]
+ACR = ['CESCE','CVC','CVL','PPMS','PAI','EVARS','E3D','AED','RGPD','EMI','CPE','CRIP','CDI','ULIS','PPRE','EPLE','CA','IP','PHARE']
+def kick(k):
+    k = cap(k.lower())
+    for a in ACR: k = re.sub(r'\b'+a.lower()+r'\b', a, k, flags=re.I) if a!='PHARE' else re.sub(r'\bphare\b','pHARe',k)
+    return k
 
 def fmt(p):
     c = p['caption']
@@ -91,7 +96,7 @@ def fmt(p):
     prog = []
     for s in sl[1:-2]:
         if s['kind'] in ('list', 'scene'):
-            prog.append(f"• {cap(s['kicker'].lower())} : {s['title']}" if len(s['title']) < 28 or not s['kicker'] else f"• {s['title']}")
+            prog.append(f"• {kick(s['kicker'])} : {s['title']}" if len(s['title']) < 28 or not s['kicker'] else f"• {s['title']}")
     if p['slug'] == '2026-12-06-bilan-semaine':
         prog = []
     if prog:
