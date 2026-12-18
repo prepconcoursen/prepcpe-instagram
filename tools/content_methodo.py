@@ -1,6 +1,8 @@
 """5 carrousels méthodo de l'écrit, ancrés sur les rapports de jury (externe et 3e concours 2025 et 2026). Rien n'est publié."""
 import json, os
+import content_dec
 from content_dec import cover, L, S, Q, A, cta, GEN, styles, TAGS, HERE
+content_dec.POOL = [x for x in content_dec.POOL if x != 's9']
 
 P = []
 def add(slug, cov, slides, caption, tags):
@@ -8,7 +10,7 @@ def add(slug, cov, slides, caption, tags):
     P.append(dict(slug=slug, date=None, fiche=None, style=cov, styles=styles(cov, i + 40), slides=slides,
                   caption=caption + "\n\n" + TAGS + " " + tags, title=slug))
 
-add("methodo-1-analyser-le-sujet", "s9", [
+add("methodo-1-analyser-le-sujet", "s7", [
     cover("MÉTHODO DE L'ÉCRIT · 1/5", "Bien lire la commande", "Ce que reproche le jury en premier", "Écrit", 100),
     L("LE CONSTAT DU JURY", "Une commande mal lue", [
         "Session 2026 : près de 80 % des copies ne répondent pas entièrement à la commande.",
@@ -58,7 +60,7 @@ Réciter sa fiche au lieu de répondre à la question posée.
 
 👉 Lien en bio.""", "#methodo #ecrit #rapportdejury")
 
-add("methodo-2-problematique-et-plan", "s7", [
+add("methodo-2-problematique-et-plan", "s12", [
     cover("MÉTHODO DE L'ÉCRIT · 2/5", "Problématique et plan", "Une mise en tension, pas une simple question", "Plan", 100),
     L("LE CONSTAT DU JURY", "Ce que relèvent les rapports", [
         "2026 : problématique souvent absente, ou simple reprise du sujet.",
@@ -108,7 +110,7 @@ Un catalogue de dispositifs sans fil conducteur.
 
 👉 Lien en bio.""", "#methodo #problematique #plan")
 
-add("methodo-3-introduction-et-conclusion", "s12", [
+add("methodo-3-introduction-et-conclusion", "s15", [
     cover("MÉTHODO DE L'ÉCRIT · 3/5", "Introduction et conclusion", "Ce que le jury attend aux deux bouts de la copie", "Intro", 100),
     L("L'INTRODUCTION", "Ce que dit le jury", [
         "Poser le contexte et définir les termes clés.",
@@ -157,7 +159,7 @@ Une conclusion écrite en dernière minute, ou absente.
 
 👉 Lien en bio.""", "#methodo #introduction #conclusion")
 
-add("methodo-4-references-et-exemples", "s15", [
+add("methodo-4-references-et-exemples", "s8", [
     cover("MÉTHODO DE L'ÉCRIT · 4/5", "Références et exemples", "Montrer qu'on connaît la recherche et le terrain", "Sources", 100),
     L("LE CONSTAT DU JURY", "Des références rares", [
         "2026 : sociologie, psychologie, sciences de l'éducation peu mobilisées.",
@@ -206,7 +208,7 @@ Une citation décorative, sans lien avec la problématique.
 
 👉 Lien en bio.""", "#methodo #references #sciencesdeleducation")
 
-add("methodo-5-gerer-le-temps-et-se-relire", "s13", [
+add("methodo-5-gerer-le-temps-et-se-relire", "s16", [
     cover("MÉTHODO DE L'ÉCRIT · 5/5", "Gérer le temps, se relire", "Un enjeu majeur, selon le jury", "Temps", 100),
     L("LE CADRE", "Les repères des rapports", [
         "Composition : 4 heures. Analyse d'une situation éducative : 5 heures.",

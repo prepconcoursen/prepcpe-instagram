@@ -5429,16 +5429,16 @@
   "slug": "methodo-1-analyser-le-sujet",
   "date": null,
   "fiche": null,
-  "style": "s9",
+  "style": "s7",
   "styles": [
-   "s9",
-   "s10",
+   "s7",
    "s11",
    "s12",
    "s13",
    "s15",
    "s16",
-   "s9"
+   "s10",
+   "s7"
   ],
   "slides": [
    {
@@ -5539,16 +5539,16 @@
   "slug": "methodo-2-problematique-et-plan",
   "date": null,
   "fiche": null,
-  "style": "s7",
+  "style": "s12",
   "styles": [
-   "s7",
    "s12",
-   "s13",
    "s15",
    "s16",
    "s7",
-   "s9",
-   "s7"
+   "s10",
+   "s11",
+   "s13",
+   "s12"
   ],
   "slides": [
    {
@@ -5650,16 +5650,16 @@
   "slug": "methodo-3-introduction-et-conclusion",
   "date": null,
   "fiche": null,
-  "style": "s12",
+  "style": "s15",
   "styles": [
-   "s12",
-   "s16",
-   "s7",
-   "s9",
+   "s15",
    "s10",
    "s11",
+   "s12",
    "s13",
-   "s12"
+   "s15",
+   "s16",
+   "s15"
   ],
   "slides": [
    {
@@ -5759,16 +5759,16 @@
   "slug": "methodo-4-references-et-exemples",
   "date": null,
   "fiche": null,
-  "style": "s15",
+  "style": "s8",
   "styles": [
-   "s15",
-   "s10",
-   "s11",
-   "s12",
+   "s8",
    "s13",
    "s15",
    "s16",
-   "s15"
+   "s7",
+   "s10",
+   "s11",
+   "s8"
   ],
   "slides": [
    {
@@ -5869,16 +5869,16 @@
   "slug": "methodo-5-gerer-le-temps-et-se-relire",
   "date": null,
   "fiche": null,
-  "style": "s13",
+  "style": "s16",
   "styles": [
-   "s13",
-   "s15",
    "s16",
    "s7",
-   "s9",
    "s10",
    "s11",
-   "s13"
+   "s12",
+   "s13",
+   "s15",
+   "s16"
   ],
   "slides": [
    {
