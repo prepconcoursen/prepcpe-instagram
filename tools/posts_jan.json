@@ -1,0 +1,2131 @@
+[
+ {
+  "slug": "2026-12-26-statut-missions",
+  "date": "2026-12-26",
+  "fiche": 1,
+  "style": "s12",
+  "styles": [
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s12"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "LE MÉTIER · FICHE 1",
+    "title": "Statut et missions du CPE",
+    "note": "Du surveillant général au cadre éducatif",
+    "sticker": "CPE",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "HISTOIRE",
+    "title": "Trois repères",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "1847 : le surveillant général, fonction de discipline et de surveillance.",
+     "1970 : création du corps des CPE (décret du 12 août 1970), de la surveillance à l'éducation.",
+     "2015 : la circulaire du 10 août fait du CPE un acteur de la politique éducative."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES MISSIONS",
+    "title": "Circulaire n° 2015-139",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Trois domaines : la politique éducative de l'établissement, le suivi des élèves, l'organisation de la vie scolaire.",
+     "Les codes M1 à M7 sont des repères de révision : à l'écrit, cite la circulaire."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES COMPÉTENCES",
+    "title": "Référentiel du 1er juillet 2013",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "14 compétences communes aux professeurs et aux personnels d'éducation (CC1 à CC14).",
+     "8 compétences spécifiques au CPE (C1 à C8).",
+     "Le jury attend qu'on les cite à bon escient, sans les réciter."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE STATUT",
+    "title": "Un cadre éducatif",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Fonctionnaire de catégorie A, responsable du service de vie scolaire, conseiller du chef d'établissement.",
+     "Ni adjoint, ni enseignant : il appartient à l'équipe de direction élargie.",
+     "Sur 35 heures, 4 sont laissées à l'organisation de ses missions (circulaire de 2015)."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "L'ÉVALUATION",
+    "title": "Trois rendez-vous de carrière",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Deux évaluateurs : le chef d'établissement et l'IA-IPR Établissements et vie scolaire.",
+     "Une grille issue du référentiel de 2013, à quatre niveaux d'appréciation.",
+     "Un rendez-vous favorable peut accélérer d'un an l'avancement d'échelon."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Ce que le jury attend",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Une posture de cadre éducatif, ni surveillant ni simple exécutant (CC6).",
+     "Un professionnel qui conçoit son activité sous l'autorité du chef d'établissement.",
+     "Il se forme, analyse ses pratiques, rejoint les réseaux (CC14)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 1 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🧭 Statut et missions du CPE\n\nPour réussir l'écrit comme l'oral, il faut d'abord maîtriser le métier lui-même.\n\nAu programme\n• Trois repères historiques : 1847, 1970, 2015\n• Les missions de la circulaire du 10 août 2015\n• Les 14 compétences communes et les 8 compétences spécifiques\n• Le statut et l'évaluation (rendez-vous de carrière)\n\n🎯 Le rôle du CPE\n• Un cadre éducatif de l'équipe de direction élargie, qui conçoit son activité sous l'autorité du chef d'établissement\n• Se former et analyser ses pratiques (CC14)\n\n⚠️ Piège classique\nCiter la circulaire de 1982 comme texte en vigueur : c'est celle de 2015.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Quelle date ou quel texte du métier te résiste le plus ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #statut #missions #circulaire2015",
+  "title": "statut-missions"
+ },
+ {
+  "slug": "2026-12-27-situation-jury-eleves-a-problemes",
+  "date": "2026-12-27",
+  "fiche": 1,
+  "style": "s10",
+  "styles": [
+   "s10",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s10"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "SITUATION DE JURY · FICHE 1",
+    "title": "Que répondre ?",
+    "note": "« Le CPE gère les élèves qui posent problème »",
+    "sticker": "Jury",
+    "size": 130
+   },
+   {
+    "kind": "scene",
+    "kicker": "LA SITUATION",
+    "title": "Un professeur vous dit",
+    "lines": [
+     "« Le CPE est là pour gérer les élèves qui posent problème. »",
+     "Que lui répondez-vous ?"
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "1 · RECONNAÎTRE",
+    "title": "La part de vérité",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Le CPE contribue au respect des règles et au traitement des incidents (C2).",
+     "Ne pas se braquer : montrer qu'on comprend cette perception du métier."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "2 · RAPPELER LE CADRE",
+    "title": "La circulaire de 2015",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Politique éducative (M1), citoyenneté (M2), suivi de tous les élèves (M3), climat scolaire (M6).",
+     "L'application du règlement intérieur relève de tous les personnels, pas du seul CPE."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "3 · PROPOSER",
+    "title": "Une coopération concrète",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Un temps d'échange avec l'équipe pédagogique.",
+     "Une co-intervention en heure de vie de classe.",
+     "Un suivi partagé des élèves en difficulté."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES PIÈGES",
+    "title": "À éviter",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Réduire le métier à la discipline et à la surveillance.",
+     "Se présenter comme le supérieur des professeurs ou l'adjoint du chef d'établissement.",
+     "Répondre sur la défensive, sans exemple d'action."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Une réponse de cadre éducatif",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Répondre par les textes, puis par une proposition d'équipe (C8, CC10).",
+     "Valoriser la coopération plutôt que défendre un territoire."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 1 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🎤 Situation de jury : « Le CPE gère les élèves à problèmes »\n\nUn professeur vous dit que le CPE est là pour gérer les élèves qui posent problème. Que répondre ?\n\nAu programme\n• Reconnaître la part de vérité\n• Rappeler le cadre de la circulaire de 2015\n• Proposer une coopération concrète\n\n🎯 Le rôle du CPE\n• Répondre en cadre éducatif, par les textes puis par une proposition d'équipe (C8, CC10)\n\n⚠️ Piège classique\nSe présenter comme le supérieur des professeurs ou l'adjoint du chef d'établissement.\n\n📌 Entraîne-toi à voix haute, puis enregistre ce post pour tes révisions.\n\n💬 Quelle autre question du même type te redoute-tu à l'oral ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #oral #situationdejury #entretien",
+  "title": "situation-jury-eleves-a-problemes"
+ },
+ {
+  "slug": "2026-12-28-referentiel-competences",
+  "date": "2026-12-28",
+  "fiche": 2,
+  "style": "s9",
+  "styles": [
+   "s9",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "COMPÉTENCES · FICHE 2",
+    "title": "Le référentiel de 2013",
+    "note": "14 compétences communes, 8 spécifiques",
+    "sticker": "Réf.",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'ESSENTIEL",
+    "title": "Un arrêté du 1er juillet 2013",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Référentiel des compétences professionnelles des métiers du professorat et de l'éducation.",
+     "Il s'applique aux professeurs, aux professeurs documentalistes et aux CPE.",
+     "Chaque compétence est déclinée en capacités."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "14 COMMUNES",
+    "title": "CC1 à CC14",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Valeurs de la République (CC1), diversité des élèves (CC4), éducateur responsable (CC6), coopérer en équipe (CC10).",
+     "Coopérer avec les parents (CC12) et avec les partenaires (CC13).",
+     "Développement professionnel (CC14)."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "8 SPÉCIFIQUES",
+    "title": "C1 à C8",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "C1 : espace, temps, sécurité. C2 : règles de vie et de droit. C3 : volet éducatif du projet.",
+     "C4 : équipe de vie scolaire. C5 : parcours de l'élève. C6 : citoyenneté participative.",
+     "C7 : parcours des élèves. C8 : équipe pédagogique."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "MISSIONS ET COMPÉTENCES",
+    "title": "Un lien à justifier",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Politique éducative : C3, C8. Citoyenneté : C6, CC1. Suivi des élèves : C5, C7.",
+     "Familles : CC12. Espace et temps : C1. Climat : C2, C3, CC6. Équipe : C4.",
+     "Aide de révision proposée par Prep'CPE : à justifier toi-même."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "À L'ÉCRIT, À L'ORAL",
+    "title": "Comment s'en servir",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Écrit : une ou deux compétences précises, avec ce qu'elles impliquent concrètement.",
+     "Mieux vaut « C6 : former les délégués » qu'une liste de codes.",
+     "Oral : justifier une proposition par la compétence qu'elle mobilise."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Une grille de lecture de son action",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Analyser sa pratique et préparer ses rendez-vous de carrière (CC14).",
+     "Un arrêté de 2026 fixe un référentiel de formation, mais celui de 2013 reste la référence."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 2 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "📐 Le référentiel de compétences de 2013\n\nLe jury attend qu'on le cite à bon escient, jamais qu'on le récite.\n\nAu programme\n• Un arrêté du 1er juillet 2013\n• 14 compétences communes (CC1 à CC14)\n• 8 compétences spécifiques au CPE (C1 à C8)\n• Comment s'en servir à l'écrit et à l'oral\n\n🎯 Le rôle du CPE\n• Utiliser le référentiel comme grille de lecture de son action\n• Justifier une proposition par la compétence qu'elle mobilise\n\n⚠️ Piège classique\nAligner une liste de codes sans dire ce qu'ils impliquent concrètement.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Quelle compétence te semble la plus difficile à acquérir pour un CPE débutant ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #referentiel #competences",
+  "title": "referentiel-competences"
+ },
+ {
+  "slug": "2026-12-29-education-citoyennete",
+  "date": "2026-12-29",
+  "fiche": 9,
+  "style": "s16",
+  "styles": [
+   "s16",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s16"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "CITOYENNETÉ · FICHE 9",
+    "title": "Former des citoyens",
+    "note": "Savoirs, expérience, climat",
+    "sticker": "EMC",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "TROIS LEVIERS",
+    "title": "Comment s'apprend la citoyenneté",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Les savoirs : EMC, histoire, éducation aux médias et à l'information.",
+     "L'expérience : élections, délégués, CVC, CVL, associations.",
+     "Le climat : règles justes et expliquées, écoute des élèves."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES TEMPS FORTS",
+    "title": "Au fil de l'année",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Septembre-octobre : élections des délégués avant la fin de la 7e semaine, semaine de la démocratie scolaire.",
+     "Octobre-novembre : formation des délégués, installation du CVC. 9 décembre : journée de la laïcité.",
+     "Mai-juin : bilan des instances au CA."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA DÉMARCHE",
+    "title": "Des élections qui éduquent",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Avant : heure de vie de classe, professions de foi accompagnées.",
+     "Le jour du scrutin : urne, isoloir, émargement, dépouillement par les élèves.",
+     "Après : formation des élus, rencontres régulières avec le CPE."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "FORMER LES DÉLÉGUÉS",
+    "title": "Ce qu'on leur apprend",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Le rôle des instances : conseil de classe, CA, CVL, CVC.",
+     "Une posture : neutralité, discrétion, représenter la classe et non soi-même.",
+     "Des méthodes : recueillir l'avis, prendre la parole, rendre compte."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA RECHERCHE",
+    "title": "Le cours ne suffit pas",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Selon la synthèse du CNESCO (Bozec, 2016), le cours améliore les connaissances mais pas automatiquement les attitudes.",
+     "Un climat ouvert, des pédagogies actives et la participation ont des effets positifs."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Faire de la participation un apprentissage",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Organiser les élections, former les élus, faire vivre les instances (M2, C6).",
+     "Relier chaque action aux valeurs de la République (CC1) et valoriser l'engagement (C7).",
+     "Construire avec les professeurs d'EMC et le documentaliste (C8)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 9 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🗳️ Éduquer à la citoyenneté\n\nLa citoyenneté ne se réduit pas à des élections : elle s'apprend de trois façons.\n\nAu programme\n• Les savoirs, l'expérience et le climat\n• Les temps forts de l'année\n• Des élections qui éduquent\n• La formation des délégués\n\n🎯 Le rôle du CPE\n• Organiser, former, accompagner : M2 et C6\n• Relier chaque action aux valeurs de la République (CC1)\n\n⚠️ Piège classique\nRéduire la citoyenneté à des élections, et oublier les élèves qui ne sont pas élus.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Comment les délégués ont-ils été formés dans ton établissement ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #citoyennete #emc #delegues",
+  "title": "education-citoyennete"
+ },
+ {
+  "slug": "2026-12-30-biblio-rouyer",
+  "date": "2026-12-30",
+  "fiche": 9,
+  "style": "s13",
+  "styles": [
+   "s13",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s13"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Éducation et citoyenneté",
+    "note": "Rouyer, Beaumatin et Fondeville, De Boeck, 2020",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'OUVRAGE",
+    "title": "Chercheurs et praticiens",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Un collectif d'environ trente auteurs du réseau REPCITE (universités de Toulouse et de Bordeaux), 352 pages.",
+     "Trois parties : penser les liens, décrire les dispositifs, étudier la participation politique."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "La citoyenneté se socialise",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Transmettre connaissances et valeurs ne suffit pas.",
+     "Le rapport à la citoyenneté naît d'une socialisation collective : les jeunes confrontent leurs visions du monde.",
+     "Ils sont acteurs d'une co-construction, pas des réceptacles."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "DES DISPOSITIFS",
+    "title": "Conseils, débats, projets",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Conseils d'élèves, conseil municipal des enfants, débats, ateliers de philosophie, théâtre.",
+     "Le désaccord et le conflit y sont formateurs : argumenter, se représenter le point de vue d'autrui.",
+     "Le « moment-école » compte dans la carrière d'engagement."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "HUIT FORMES D'ENGAGEMENT",
+    "title": "Trois catégories",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Non-participation : antipolitique (rejet) ou apolitique (désintérêt).",
+     "Participation civile : psychologique, idéologique ou civique, comme l'engagement associatif.",
+     "Participation politique : conventionnelle (voter) ou activiste (pétition, désobéissance civile)."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "DES NUANCES",
+    "title": "Attention à l'alibi",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "La citoyenneté est devenue « une tentative de démocratie », parfois un moyen de maintenir la paix scolaire.",
+     "Les dispositifs sont multiples et instables.",
+     "Pour Arendt, éduquer à la citoyenneté, c'est aussi restaurer le cadre où s'exerce l'autorité de l'adulte."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Pour le jury",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Faire des instances un lieu d'apprentissage, pas une formalité (M2, C6).",
+     "Accueillir le désaccord comme matière éducative et ne pas oublier les élèves peu engagés (CC1).",
+     "Relier CVC, CVL et vie associative."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 9 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "📖 Bibliographie 2026 : Éducation et citoyenneté\n\nUne lecture de l'ouvrage dirigé par Véronique Rouyer, Ania Beaumatin et Bruno Fondeville (De Boeck, 2020).\n\nAu programme\n• La thèse : la citoyenneté naît d'une socialisation collective\n• Conseils, débats, projets : des dispositifs qui font apprendre\n• Huit formes d'engagement en trois catégories\n• Les nuances : l'alibi et la paix scolaire\n\n🎯 Le rôle du CPE\n• Faire des instances un lieu d'apprentissage (M2, C6)\n• Accueillir le désaccord comme matière éducative\n\n⚠️ Piège classique\nCroire que transmettre des valeurs suffit à former des citoyens et des citoyennes.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Fiche de lecture construite par Prep'CPE : à vérifier dans le livre avant de citer un passage.\n\n💬 Quel dispositif de ton établissement fait vraiment apprendre la citoyenneté ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #rouyer #citoyennete",
+  "title": "biblio-rouyer"
+ },
+ {
+  "slug": "2026-12-31-six-reperes-fin-annee",
+  "date": "2026-12-31",
+  "fiche": null,
+  "style": "s15",
+  "styles": [
+   "s15",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s15"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BILAN 2026",
+    "title": "6 repères pour finir l'année",
+    "note": "Textes, dates, chiffres",
+    "sticker": "Bilan",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "LE MÉTIER",
+    "title": "Trois textes",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Décret du 12 août 1970 : création du corps des CPE.",
+     "Référentiel du 1er juillet 2013 : 14 compétences communes, 8 spécifiques.",
+     "Circulaire n° 2015-139 du 10 août 2015 : les missions."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE CA",
+    "title": "Une instance tripartite",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Un tiers de membres de droit, un tiers de représentants des personnels, un tiers de représentants des parents et des élèves.",
+     "Il se réunit au moins trois fois par an et adopte le projet, le règlement intérieur, le budget."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE PROJET",
+    "title": "Projet d'établissement",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Adopté par le CA pour trois à cinq ans (la circulaire du 1er juillet 2024 retient cinq ans).",
+     "Contrat d'objectifs : une obligation de moyens, pas de résultats.",
+     "Le plan de lutte contre le harcèlement lui est annexé."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES ÉLÈVES",
+    "title": "Citoyenneté",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Élection des délégués de classe avant la fin de la 7e semaine de cours.",
+     "Semaine de la démocratie scolaire : la sixième semaine après la rentrée.",
+     "9 décembre : journée de la laïcité."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE CONSEIL DE CLASSE",
+    "title": "Qui siège ?",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Les professeurs de la classe, deux délégués des parents, deux délégués des élèves, le CPE.",
+     "Présidé par le chef d'établissement ou son représentant ; en cas de désaccord, il décide."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Un repère sert l'action",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Cité à bon escient, un repère légitime une action : le règlement intérieur (C2), le volet éducatif (C3), les élections (C6).",
+     "Au jury : cite le texte, puis dis ce que tu ferais."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🥂 6 repères pour finir l'année\n\nPour la dernière publication de 2026, six repères à retenir avant de souffler.\n\nAu programme\n• Trois textes du métier\n• Le conseil d'administration\n• Le projet d'établissement\n• Les élections des délégués\n• Le conseil de classe\n\n🎯 Le rôle du CPE\n• Citer un repère, puis dire ce qu'on ferait : C2, C3, C6\n\n⚠️ Piège classique\nRéciter des dates sans dire à quelle action elles servent.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Bonne fin d'année à toutes et à tous.\n\n💬 Quel repère de ce post connaissais-tu déjà ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bilan #reperes",
+  "title": "six-reperes-fin-annee"
+ },
+ {
+  "slug": "2027-01-01-bonne-annee-habitudes",
+  "date": "2027-01-01",
+  "fiche": null,
+  "style": "s7",
+  "styles": [
+   "s7",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s7"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BONNE ANNÉE 2027",
+    "title": "5 habitudes pour tenir",
+    "note": "La régularité plutôt que le marathon",
+    "sticker": "2027",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "HABITUDE 1",
+    "title": "Une fiche, puis la voix",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Lire une fiche, la fermer, puis redire l'essentiel à voix haute.",
+     "Dix minutes par jour valent mieux qu'une longue séance par mois."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "HABITUDE 2",
+    "title": "Relier à une mission",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Pour chaque notion : quelle mission de la circulaire, quelle compétence ?",
+     "C'est ce que le jury attend : une notion mise au service du métier."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "HABITUDE 3",
+    "title": "Un auteur par sujet",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Associer chaque thème à une référence de la bibliographie 2026.",
+     "Vérifier chiffres et citations dans les livres avant de les écrire."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "HABITUDE 4",
+    "title": "S'entraîner à rédiger",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Un sujet d'annale par semaine : termes, acteurs, contexte, problématique, plan.",
+     "Lire les rapports de jury pour ne pas reproduire ce qu'ils reprochent."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "HABITUDE 5",
+    "title": "Se tester et se relire",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Quiz, situation de jury à voix haute, chronomètre.",
+     "Réserver du temps à la relecture, aussi à l'entraînement."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Penser comme un cadre éducatif",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Analyser, coordonner, décider avec l'équipe (C3, C8, CC10).",
+     "Chaque habitude entraîne cette posture : celle que le jury veut voir."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🎆 Bonne année 2027 : 5 habitudes pour tenir\n\nBonne année à toutes celles et ceux qui préparent le concours !\n\nAu programme\n• Une fiche, puis la voix\n• Relier chaque notion à une mission\n• Un auteur par sujet\n• S'entraîner à rédiger\n• Se tester et se relire\n\n🎯 Le rôle du CPE\n• Penser et répondre en cadre éducatif : analyser, coordonner, décider avec l'équipe\n\n⚠️ Piège classique\nVouloir tout réviser d'un coup au lieu de tenir un rythme.\n\n📌 Enregistre ce post pour garder tes résolutions sous la main.\n\n💬 Quelle habitude vas-tu tenir cette semaine ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bonneannee #methode #revisions",
+  "title": "bonne-annee-habitudes"
+ },
+ {
+  "slug": "2027-01-02-biblio-prairat",
+  "date": "2027-01-02",
+  "fiche": 16,
+  "style": "s11",
+  "styles": [
+   "s11",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s11"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "La sanction en éducation",
+    "note": "Eirick Prairat, PUF, Que sais-je ?",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "Pas d'éducation sans sanction",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "La question n'est pas de savoir s'il faut sanctionner, mais comment le faire pour responsabiliser.",
+     "Depuis trente ans, les professionnels sont « étrangement silencieux » sur la sanction.",
+     "Le droit a sa place à l'école, subordonné à une visée éducative."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "TROIS FINALITÉS",
+    "title": "Pourquoi sanctionner",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Éthique : responsabiliser en imputant les conséquences de ses actes.",
+     "Politique : rappeler la primauté de la loi, non celle des adultes.",
+     "Sociale : un coup d'arrêt qui socialise."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "QUATRE PRINCIPES",
+    "title": "Une sanction éducative",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Signification : une parole qui explique.",
+     "Objectivation : on sanctionne l'acte, pas la personne.",
+     "Privation d'un droit ou d'une activité, puis socialisation : un geste vers la victime ou le groupe."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "RÉPARATION ET EXCLUSION",
+    "title": "Deux outils délicats",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Réparation : consentement, suffisance, accompagnement, significativité.",
+     "Exclusion temporaire : utile si l'élève est intégré au groupe, risquée s'il est en rupture.",
+     "Alternative : l'exclusion-inclusion, dans un lieu encadré."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "DROIT ET ÉDUCATION",
+    "title": "Punitions et sanctions",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Punition : ordre intérieur, tous les personnels. Sanction : chef d'établissement ou conseil de discipline.",
+     "Proportionnalité, légalité, individualisation, contradictoire.",
+     "« On juridicise sans juridictionnaliser. »"
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Pour le jury",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Garantir le respect des règles de droit avec les autres personnels (C2).",
+     "Faire dire la sanction avec des mots, viser l'acte, proposer un geste de réparation (CC6).",
+     "Distinguer punition et sanction, comme l'exige le règlement intérieur."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 16 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "⚖️ Bibliographie 2026 : La sanction en éducation\n\nUne lecture du « Que sais-je ? » d'Eirick Prairat (PUF) : pas d'éducation sans sanction, mais laquelle ?\n\nAu programme\n• La thèse : comment sanctionner, plutôt que s'il faut sanctionner\n• Trois finalités : éthique, politique, sociale\n• Quatre principes : signification, objectivation, privation, socialisation\n• Réparation, exclusion, droit\n\n🎯 Le rôle du CPE\n• Garantir les règles de droit avec les autres personnels (C2)\n• Viser l'acte, pas la personne (CC6)\n\n⚠️ Piège classique\nConfondre punition (ordre intérieur) et sanction disciplinaire.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Le cadre réglementaire cité dans l'ouvrage renvoie aux textes de 2000 : à vérifier dans la fiche 16 de Prep'CPE.\n\n💬 Quelle sanction éducative as-tu vue fonctionner ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #prairat #sanction",
+  "title": "biblio-prairat"
+ },
+ {
+  "slug": "2027-01-03-quiz-du-dimanche",
+  "date": "2027-01-03",
+  "fiche": null,
+  "style": "s9",
+  "styles": [
+   "s9",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s9"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "QUIZ DU DIMANCHE",
+    "title": "3 questions, 3 fiches",
+    "note": "Teste tes bases",
+    "sticker": "Quiz",
+    "size": 100
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "Quel texte fixe les missions actuelles du CPE ?",
+    "options": [
+     "La circulaire de 1982 sur les missions",
+     "La circulaire de 2015",
+     "Le décret statutaire de 1970"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "B",
+    "title": "La circulaire de 2015",
+    "lines": [
+     "Circulaire n° 2015-139 du 10 août 2015 (fiche 1).",
+     "Elle fait du CPE un acteur de la politique éducative (M1, M3, M6)."
+    ]
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "Combien de compétences spécifiques au CPE compte le référentiel de 2013 ?",
+    "options": [
+     "14",
+     "4",
+     "8"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "C",
+    "title": "Huit, de C1 à C8",
+    "lines": [
+     "Les 14 compétences communes (CC1 à CC14) s'y ajoutent (fiche 2).",
+     "À citer avec précision : « C6 : former les délégués »."
+    ]
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "Avant la fin de quelle semaine de cours élit-on les délégués de classe ?",
+    "options": [
+     "La 7e semaine",
+     "La 3e semaine",
+     "La 12e semaine"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "A",
+    "title": "La 7e semaine",
+    "lines": [
+     "Scrutin uninominal à deux tours (fiches 4 et 9).",
+     "Le CPE coordonne les élections, puis forme les élus (M2, C6)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🧠 Quiz du dimanche : 3 questions, 3 fiches\n\nTeste tes bases avec trois questions : quel texte fixe les missions du CPE, combien de compétences spécifiques compte le référentiel de 2013, avant quelle semaine élit-on les délégués ?\n\n🎯 Le rôle du CPE\n• Chaque réponse est reliée à une mission : politique éducative (M1), suivi des élèves (M3), citoyenneté (M2, C6)\n\n📌 Les fiches 1, 2, 4 et 9 sont sur Prep'CPE. Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Combien de bonnes réponses ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #quiz #dimanche",
+  "title": "quiz-du-dimanche"
+ },
+ {
+  "slug": "2027-01-04-education-prioritaire",
+  "date": "2027-01-04",
+  "fiche": null,
+  "style": "s12",
+  "styles": [
+   "s12",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s12"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "ÉDUCATION PRIORITAIRE",
+    "title": "Donner plus à ceux qui ont moins",
+    "note": "REP, REP+ : ce que le CPE doit savoir",
+    "sticker": "REP+",
+    "size": 92
+   },
+   {
+    "kind": "list",
+    "kicker": "L'ESSENTIEL",
+    "title": "Une politique de moyens",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Plus de moyens pour les écoles et les collèges qui accueillent beaucoup d'élèves de milieux défavorisés.",
+     "Deux niveaux depuis la rentrée 2015 : REP+ (difficultés sociales les plus fortes) et REP.",
+     "Un réseau associe un collège et les écoles de son secteur."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "REPÈRES",
+    "title": "Quatre étapes",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "1981 : les ZEP, discrimination positive territoriale.",
+     "2013-2015 : refondation, loi du 8 juillet 2013, circulaire du 4 juin 2014, carte REP et REP+.",
+     "2019 : les cités éducatives. Dates à vérifier dans les textes."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "INDICE SOCIAL OU IPS",
+    "title": "Ne pas confondre",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "L'indice social a servi à classer les collèges : élèves défavorisés, boursiers, quartier prioritaire, redoublants avant la 6e.",
+     "L'IPS mesure le profil social moyen d'un établissement : définition à vérifier avant de la citer à l'écrit."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES MOYENS",
+    "title": "Ce que reçoivent les réseaux",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Dotation horaire abondée ; en REP+, heures pondérées pour dégager du temps de travail collectif.",
+     "Classes dédoublées en CP et CE1, Devoirs faits, cordées de la réussite."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA RECHERCHE",
+    "title": "Des résultats nuancés",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Blanchard et Cayouette-Remblière : des résultats plutôt décevants et un risque de stigmatisation, à relativiser, car sans ces moyens ils seraient peut-être pires.",
+     "Un cadre de moyens, pas un destin."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Faire du climat un levier",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Poser un diagnostic partagé, un cadre clair et sécurisant, un contact rapide avec les familles (M3, M4, CC12).",
+     "S'appuyer sur la cité éducative et les associations (CC13) : partir des forces, pas de la fatalité."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🏘️ Éducation prioritaire : REP, REP+\n\nUn sujet fréquent à l'écrit (inégalités, mixité, climat, familles) que peu de candidats et de candidates maîtrisent.\n\nAu programme\n• Une politique de moyens à deux niveaux : REP et REP+\n• Quatre repères historiques\n• Indice social ou IPS : ne pas confondre\n• Les moyens et ce qu'en dit la recherche\n\n🎯 Le rôle du CPE\n• Un diagnostic partagé, un cadre sécurisant, les familles et les partenaires (M3, M4, CC12, CC13)\n• Éviter de stigmatiser l'établissement et ses élèves\n\n⚠️ Piège classique\nPrésenter l'éducation prioritaire comme un destin plutôt que comme un cadre de moyens.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Chiffres, dates et textes à vérifier avant de les citer à l'écrit.\n\n💬 Quel levier d'un réseau d'éducation prioritaire te semble le plus efficace pour la vie scolaire ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #educationprioritaire #rep #inegalites",
+  "title": "education-prioritaire"
+ },
+ {
+  "slug": "2027-01-05-biblio-condette-mediation",
+  "date": "2027-01-05",
+  "fiche": 12,
+  "style": "s16",
+  "styles": [
+   "s16",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s16"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "La médiation par les élèves",
+    "note": "Condette-Castelain et Hue-Nonin, Canopé, 2014",
+    "sticker": "Lire",
+    "size": 92
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "Un outil précieux, à cadrer",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Régler pacifiquement les petits conflits et former à la responsabilité et à la démocratie.",
+     "À penser comme un dispositif d'établissement, accompagné par des adultes formés."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "L'OUVRAGE",
+    "title": "Une recherche-action",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Cinq ans dans un collège d'environ 400 élèves, à la demande du chef d'établissement.",
+     "Une quinzaine d'élèves médiateurs, quelques dizaines de médiations par an.",
+     "Adultes : satisfaits mais déplorent la lourdeur. Élèves : utile."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES DÉRIVES",
+    "title": "Ce qu'il faut éviter",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Sous-, fausse ou sur-responsabilisation des élèves.",
+     "Une préparation « bricolée », non évaluée.",
+     "Des médiateurs traités de « traîtres » ou victimes de représailles."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA DÉMARCHE",
+    "title": "Cinq étapes",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Informer la communauté scolaire",
+     "Former des adultes accompagnateurs",
+     "Sensibiliser et recruter les élèves",
+     "Former les élèves médiateurs",
+     "Suivre par des bilans"
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES ENJEUX",
+    "title": "Trois niveaux",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Pour l'élève : autonomie, responsabilité, estime de soi.",
+     "Pour l'établissement : climat, compétences du socle, autorité.",
+     "Pour la démocratie : vivre le conflit, construire des compromis."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Un levier à manier avec précaution",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Pour les petits conflits entre élèves, jamais pour le harcèlement (C2, M6).",
+     "Porter le dispositif avec le chef d'établissement, former les adultes, suivre les bilans (C3, CC10).",
+     "Une pratique encore marginale en France : à présenter avec nuance."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 12 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🤝 Bibliographie 2026 : La médiation par les élèves\n\nUne lecture de l'ouvrage de Sylvie Condette-Castelain et Corinne Hue-Nonin (Canopé, 2014).\n\nAu programme\n• Une recherche-action de cinq ans dans un collège\n• Les dérives à éviter\n• Une démarche en cinq étapes\n• Trois niveaux d'enjeux\n\n🎯 Le rôle du CPE\n• Réserver la médiation aux petits conflits, jamais au harcèlement (C2, M6)\n• Porter un dispositif d'établissement avec des adultes formés (C3)\n\n⚠️ Piège classique\nProposer une médiation à une victime de harcèlement.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Chiffres de l'ouvrage à vérifier avant de les citer.\n\n💬 Un dispositif de médiation existe-t-il dans ton établissement ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #mediation #pairs",
+  "title": "biblio-condette-mediation"
+ },
+ {
+  "slug": "2027-01-06-biblio-garnier-societes-inclusives",
+  "date": "2027-01-06",
+  "fiche": 22,
+  "style": "s10",
+  "styles": [
+   "s10",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s10"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Sociétés inclusives",
+    "note": "Garnier, Derouet et Malet, PUR, 2020",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'OUVRAGE",
+    "title": "Un collectif de chercheurs",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Quatorze contributions de vingt-sept chercheurs, issues d'un colloque (Corse, 2017).",
+     "La question : comment rassembler les jeunes générations tout en leur permettant de ne pas se ressembler ?"
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "De l'indifférence à la reconnaissance",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "On passe de l'indifférence aux différences à leur reconnaissance : genre, origine, langue, culture, religion, âge, santé.",
+     "L'inclusion ne tient ni à un dispositif ni au seul universalisme : elle suppose reconnaissance et évolution des mentalités."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "TROIS RAPPORTS À LA DIVERSITÉ",
+    "title": "Ignorance, intelligence, reconnaissance",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Ignorance : ne pas classer, au risque de ne rien voir.",
+     "Intelligence : connaître la diversité, adapter curriculum et pédagogie.",
+     "Reconnaissance : un engagement mutuel, un vouloir-vivre ensemble, malgré les préjugés."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "TROIS DROITS",
+    "title": "Selon Bernstein",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Le droit à développer son potentiel.",
+     "Le droit à l'inclusion.",
+     "Le droit à la participation."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES LIMITES",
+    "title": "Quand l'aide marginalise",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Cibler un groupe pour l'aider peut le marginaliser (élèves roms en République tchèque).",
+     "L'« indifférence aux différences » peut stigmatiser (internats d'excellence).",
+     "L'EMC est la piste scolaire la plus prometteuse."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Reconnaître sans stigmatiser",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Accueillir chaque élève dans sa singularité, sans le réduire à un groupe (CC4).",
+     "Faire vivre l'inclusion à la vie scolaire et dans les instances (CC1, C6)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 22 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🌍 Bibliographie 2026 : Sociétés inclusives et reconnaissance des diversités\n\nUne lecture de l'ouvrage dirigé par Bruno Garnier, Jean-Louis Derouet et Régis Malet (PUR, 2020).\n\nAu programme\n• De l'indifférence aux différences à leur reconnaissance\n• Ignorance, intelligence, reconnaissance de la diversité\n• Les trois droits de Bernstein\n• Les limites des dispositifs ciblés\n\n🎯 Le rôle du CPE\n• Accueillir chaque élève dans sa singularité, sans stigmatiser (CC4)\n• Faire vivre l'inclusion au quotidien (CC1, C6)\n\n⚠️ Piège classique\nOpposer universalisme et reconnaissance au lieu de les articuler.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Ouvrage universitaire centré sur les pays occidentaux : à vérifier dans le livre avant de citer.\n\n💬 Où vois-tu, dans un établissement, l'indifférence aux différences produire de la stigmatisation ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #inclusion #diversite",
+  "title": "biblio-garnier-societes-inclusives"
+ },
+ {
+  "slug": "2027-01-07-biblio-marsollier-vulnerabilites",
+  "date": "2027-01-07",
+  "fiche": 18,
+  "style": "s13",
+  "styles": [
+   "s13",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s13"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Les vulnérabilités des élèves",
+    "note": "Christophe Marsollier, Berger-Levrault",
+    "sticker": "Lire",
+    "size": 92
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "Tous les élèves sont vulnérables",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Des fragilités, passagères ou durables, orientent le parcours scolaire.",
+     "La souffrance est souvent invisible, et l'école peut elle-même blesser.",
+     "Repérer et accompagner relève de l'éthique professionnelle."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "UN MAL-ÊTRE QUI NE SE DIT PAS",
+    "title": "Quatre émotions douloureuses",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Injustice, humiliation, impuissance, peur.",
+     "L'élève n'ose pas parler par peur du jugement.",
+     "Signaux : décrochage, repli sur soi, absentéisme, violences."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "UN DÉNI COLLECTIF",
+    "title": "L'action publique cible les EBEP",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Selon l'ouvrage, au moins 6 millions d'élèves pourraient être comptés comme à besoins particuliers.",
+     "Chiffres de l'ouvrage, sans source précisée : à vérifier avant de les citer."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA VIOLENCE PÉDAGOGIQUE ORDINAIRE",
+    "title": "Sans intention de nuire",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Remontrances, paroles blessantes, sanctions, évaluation peuvent blesser, surtout les élèves en difficulté.",
+     "Les violences éducatives ordinaires dans la famille sont un autre facteur de vulnérabilité."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "ACCOMPAGNER",
+    "title": "Un climat de bien-être",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Une stratégie d'équipe, une relation éducative de qualité : empathie, confiance, écoute active, droit à l'erreur.",
+     "Renforcer les compétences psychosociales des élèves et des personnels."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Voir ce qui ne se dit pas",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Repérer les signaux avec les AED et l'équipe, écouter, orienter (M3, M6, CC3, CC4).",
+     "Veiller à sa manière de sanctionner : viser l'acte, pas la personne (CC6).",
+     "Travailler avec l'infirmier, l'assistant de service social, le PsyEN (CC10)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 18 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🫶 Bibliographie 2026 : L'attention aux vulnérabilités des élèves\n\nUne lecture de l'ouvrage de Christophe Marsollier (Berger-Levrault).\n\nAu programme\n• La thèse : tous les élèves sont vulnérables\n• Quatre émotions douloureuses : injustice, humiliation, impuissance, peur\n• La violence pédagogique ordinaire\n• Accompagner par un climat de bien-être\n\n🎯 Le rôle du CPE\n• Repérer les signaux, écouter, orienter (M3, M6, CC3, CC4)\n• Sanctionner en visant l'acte, pas la personne (CC6)\n\n⚠️ Piège classique\nCroire que seuls les élèves à besoins particuliers sont fragiles.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Chiffres de l'ouvrage, sans source précisée dans notre fiche : à vérifier dans le livre.\n\n💬 Quel signal de fragilité t'a le plus marqué·e en stage ou en poste ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #marsollier #vulnerabilites",
+  "title": "biblio-marsollier-vulnerabilites"
+ },
+ {
+  "slug": "2027-01-08-biblio-rayou-100-mots",
+  "date": "2027-01-08",
+  "fiche": null,
+  "style": "s15",
+  "styles": [
+   "s15",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s15"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Les 100 mots de l'éducation",
+    "note": "Rayou et van Zanten, PUF, Que sais-je ?",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'OUVRAGE",
+    "title": "Un dictionnaire, pas une thèse",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Une centaine d'articles rédigés par une cinquantaine de spécialistes.",
+     "Cinq parties : apprentissage et pédagogie, valeurs et politiques, institutions et dispositifs, processus et acteurs, disciplines et méthodes.",
+     "Sa valeur : des définitions précises et nuancées pour cadrer un sujet."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "TROIS MOTS",
+    "title": "Des définitions à mobiliser",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Autorité : une influence sans contrainte, à distinguer de l'autoritarisme.",
+     "Décrochage : plus large que la déscolarisation, démobilisation même sans abandon.",
+     "Compétence : connaissances, capacités et attitudes combinées."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "ÉGALITÉ ET ÉQUITÉ",
+    "title": "Deux mots à distinguer",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Égalité d'accès, égalité des chances.",
+     "Équité : un traitement inégal selon la condition sociale, pour être juste.",
+     "Massification sans démocratisation : l'école reproduit largement les inégalités."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "DEUX TENSIONS",
+    "title": "Laïcité et judiciarisation",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Laïcité : liberté religieuse, neutralité de l'État, indépendance politique par rapport au religieux.",
+     "Judiciarisation : les familles contestent plus souvent les décisions devant les tribunaux."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "CE QUE DIT LA RECHERCHE",
+    "title": "Violence et redoublement",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Violence scolaire : relative stabilité, concentration dans certains secteurs.",
+     "La prévention exige une action globale d'établissement avec les partenaires.",
+     "Le redoublement est globalement négatif selon les chercheurs."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Un lexique pour l'écrit",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Définir précisément les termes du sujet : le jury attend une conceptualisation.",
+     "Relier chaque notion à une compétence : autorité et règles (C2), décrochage (C5), laïcité (CC1)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "📚 Bibliographie 2026 : Les 100 mots de l'éducation\n\nUne lecture du dictionnaire dirigé par Patrick Rayou et Agnès van Zanten (PUF).\n\nAu programme\n• Un dictionnaire de définitions précises et nuancées\n• Autorité, décrochage, compétence, laïcité\n• Égalité et équité\n• Ce que dit la recherche sur la violence et le redoublement\n\n🎯 Le rôle du CPE\n• Définir les termes du sujet avec précision\n• Relier chaque notion à une compétence : C2, C5, CC1\n\n⚠️ Piège classique\nConfondre autorité et autoritarisme, ou décrochage et déscolarisation.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Les chiffres de l'ouvrage viennent d'éditions plus anciennes : à actualiser avant de les citer.\n\n💬 Quel mot de l'éducation as-tu le plus de mal à définir ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #rayou #vocabulaire",
+  "title": "biblio-rayou-100-mots"
+ },
+ {
+  "slug": "2027-01-09-biblio-blanchard-sociologie",
+  "date": "2027-01-09",
+  "fiche": 23,
+  "style": "s9",
+  "styles": [
+   "s9",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s9"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Sociologie de l'école",
+    "note": "Blanchard et Cayouette-Remblière, La Découverte, 2016",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'OUVRAGE",
+    "title": "Une synthèse d'un siècle de travaux",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Pas une enquête nouvelle : des résultats établis sur les inégalités scolaires.",
+     "La thèse : malgré la généralisation de l'école et les réformes, les inégalités sociales de réussite ne reculent guère."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "MASSIFICATION",
+    "title": "N'est pas démocratisation",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Deux réseaux au XIXe siècle, collège unique en 1975, 80 % d'une classe d'âge visés au niveau du bac en 1989.",
+     "L'accès s'élargit, mais les écarts se maintiennent dans les filières : une démocratisation ségrégative."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "DES INÉGALITÉS QUI SE COMBINENT",
+    "title": "Origine, sexe, histoire migratoire",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "L'origine sociale est la plus déterminante : les écarts apparaissent dès le CP.",
+     "Les filles réussissent globalement mieux que les garçons, mais pas partout.",
+     "Le handicap d'une histoire migratoire varie selon l'origine sociale."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "D'OÙ VIENNENT-ELLES ?",
+    "title": "Plusieurs niveaux",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "La famille, mais aussi l'établissement, la classe et l'enseignant.",
+     "Orientation : effets primaires (résultats) et secondaires (information, aspirations, autocensure).",
+     "À notes égales, les choix diffèrent selon l'origine sociale."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LES POLITIQUES",
+    "title": "Des effets décevants",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Éducation prioritaire depuis 1981 : résultats décevants et risque de stigmatisation, à relativiser.",
+     "Carte scolaire : une ghettoïsation relative des établissements les plus défavorisés.",
+     "Pas de fatalisme : le monde social n'est pas déterminé."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Agir sur ce qui dépend de lui",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Repérer l'autocensure à l'orientation et accompagner élèves et familles (M3, M4, CC5).",
+     "Faire de la vie scolaire un lieu d'égalité : règles justes, accueil, assiduité (C2, CC4)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 23 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🔎 Bibliographie 2026 : Sociologie de l'école\n\nUne lecture de la synthèse de Marianne Blanchard et Joanie Cayouette-Remblière (La Découverte, 2016).\n\nAu programme\n• Massification n'est pas démocratisation\n• Des inégalités qui se combinent : origine sociale, sexe, histoire migratoire\n• Effets primaires et secondaires de l'orientation\n• Éducation prioritaire et carte scolaire\n\n🎯 Le rôle du CPE\n• Repérer l'autocensure à l'orientation (M3, CC5)\n• Faire de la vie scolaire un lieu d'égalité (C2, CC4)\n\n⚠️ Piège classique\nConclure au fatalisme : pour les auteurs, le monde social n'est pas déterminé.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Fiche de lecture construite par Prep'CPE : dates et chiffres à vérifier dans le livre.\n\n💬 Où as-tu observé de l'autocensure à l'orientation ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #blanchard #sociologie",
+  "title": "biblio-blanchard-sociologie"
+ },
+ {
+  "slug": "2027-01-10-quiz-biblio-dimanche",
+  "date": "2027-01-10",
+  "fiche": null,
+  "style": "s7",
+  "styles": [
+   "s7",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "QUIZ DU DIMANCHE",
+    "title": "3 questions, 3 lectures",
+    "note": "Teste ta bibliographie",
+    "sticker": "Quiz",
+    "size": 100
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "Combien de principes caractérisent une sanction éducative selon Prairat ?",
+    "options": [
+     "Quatre",
+     "Deux",
+     "Sept"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "A",
+    "title": "Quatre principes",
+    "lines": [
+     "Signification, objectivation, privation, socialisation (fiche 16).",
+     "Le CPE fait dire la sanction et vise l'acte, pas la personne (C2)."
+    ]
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "Pour quels conflits la médiation par les pairs est-elle adaptée ?",
+    "options": [
+     "Le harcèlement dès le premier signalement",
+     "Les petits conflits entre élèves",
+     "Toutes les fautes graves de l'année"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "B",
+    "title": "Les petits conflits entre élèves",
+    "lines": [
+     "Condette-Castelain et Hue-Nonin : un dispositif d'établissement, avec des adultes formés (fiche 12).",
+     "Le CPE la manie avec précaution, jamais pour le harcèlement (C2, M6)."
+    ]
+   },
+   {
+    "kind": "quiz",
+    "kicker": "LA QUESTION",
+    "title": "À partir de quand les écarts selon l'origine sociale apparaissent-ils, selon Blanchard et Cayouette-Remblière ?",
+    "options": [
+     "Au lycée",
+     "À l'université",
+     "Dès le CP"
+    ]
+   },
+   {
+    "kind": "answer",
+    "kicker": "LA RÉPONSE",
+    "letter": "C",
+    "title": "Dès le CP",
+    "lines": [
+     "L'origine sociale est la variable la plus déterminante.",
+     "Le CPE accompagne l'orientation et repère l'autocensure (M3, CC5)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "Fiches, quiz et audios",
+     "gratuits, tous concours"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🧠 Quiz du dimanche : 3 questions, 3 lectures\n\nTeste ta bibliographie 2026 : combien de principes pour une sanction éducative (Prairat), pour quels conflits la médiation par les pairs (Condette-Castelain et Hue-Nonin), à partir de quand les écarts sociaux apparaissent-ils (Blanchard et Cayouette-Remblière) ?\n\n🎯 Le rôle du CPE\n• Chaque réponse est reliée à une mission : règles de droit (C2), climat (M6), orientation (M3)\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Réponses à vérifier dans les livres.\n\n💬 Combien de bonnes réponses ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #quiz #bibliographie2026",
+  "title": "quiz-biblio-dimanche"
+ },
+ {
+  "slug": "2027-01-11-biblio-catheline-harcelement",
+  "date": "2027-01-11",
+  "fiche": 14,
+  "style": "s11",
+  "styles": [
+   "s11",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "BIBLIOGRAPHIE 2026",
+    "title": "Le harcèlement scolaire",
+    "note": "Nicole Catheline, PUF, Que sais-je ?, 2023",
+    "sticker": "Lire",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "LA THÈSE",
+    "title": "Ni rite de passage ni fatalité",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Une dynamique de groupe et un contexte : climat, vigilance des adultes.",
+     "Définition : une conduite agressive répétée et durable, sur fond de relation d'emprise.",
+     "L'auteure est pédopsychiatre, formatrice auprès d'enseignants."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "UN SYSTÈME DE GROUPE",
+    "title": "Harceleur, harcelé, témoins",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "La différence sert de prétexte, le harceleur fédère le groupe.",
+     "Quatre formes : physique, psychologique, sexuelle, cyber.",
+     "Les témoins peuvent nourrir ou arrêter le harcèlement."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE CONTEXTE",
+    "title": "Où et pourquoi ?",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Climat scolaire dégradé, adultes divisés qui « regardent ailleurs ».",
+     "Des lieux sans vigilance : toilettes, vestiaires, couloirs, restaurant, bus."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "REPÉRER",
+    "title": "Les signes d'alerte",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Résultats en baisse, affaires « oubliées » ou « volées », retards, refus d'EPS.",
+     "Changement d'humeur ou de copains, troubles du sommeil, crises de larmes, douleurs.",
+     "Plus le harcèlement dure, plus les conséquences sont lourdes, pour la victime comme pour l'auteur."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "AGIR",
+    "title": "Sur tous les leviers",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Le programme pHARe : huit piliers, équipe ressource, élèves ambassadeurs.",
+     "Parents associés, règles justes, apprentissage du débat et de la régulation des émotions.",
+     "Numéros verts : 3020 et 3018."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Voir, protéger, coordonner",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Repérer avec les AED, surveiller les lieux sensibles (C1, M5).",
+     "Protéger la victime, recadrer l'auteur de façon éducative (C2, M6).",
+     "Informer les familles, coopérer avec l'équipe (CC12, CC10)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 14 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🛡️ Bibliographie 2026 : Le harcèlement scolaire\n\nUne lecture du « Que sais-je ? » de Nicole Catheline (PUF, 2023), angle repérage et contexte.\n\nAu programme\n• La thèse : ni rite de passage ni fatalité\n• Un système de groupe : harceleur, harcelé, témoins\n• Les lieux sans vigilance et les signes d'alerte\n• Le programme pHARe et les leviers d'action\n\n🎯 Le rôle du CPE\n• Repérer avec les AED, surveiller les lieux sensibles (C1, M5)\n• Protéger la victime, recadrer l'auteur de façon éducative (C2, M6)\n\n⚠️ Piège classique\nProposer une médiation à une victime de harcèlement.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions. Chiffres et dispositifs à actualiser avant de les citer à l'écrit.\n\n💬 Quel lieu de ton établissement échappe le plus à la vigilance ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #bibliographie2026 #catheline #harcelement",
+  "title": "biblio-catheline-harcelement"
+ },
+ {
+  "slug": "2027-01-12-projet-etablissement-volet-educatif",
+  "date": "2027-01-12",
+  "fiche": 5,
+  "style": "s16",
+  "styles": [
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s12",
+   "s13",
+   "s16"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "PROJET D'ÉTABLISSEMENT · FICHE 5",
+    "title": "Le volet éducatif",
+    "note": "Du diagnostic aux indicateurs",
+    "sticker": "Projet",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "L'ESSENTIEL",
+    "title": "Un projet pour l'autonomie",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Adopté par le CA, sur rapport du chef d'établissement.",
+     "Trois à cinq ans : la circulaire de 2024 retient cinq ans, comme le contrat d'objectifs.",
+     "Le plan de lutte contre le harcèlement lui est annexé."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LA DÉMARCHE",
+    "title": "Cinq temps",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Diagnostic partagé",
+     "Trois ou quatre priorités",
+     "Objectifs et fiches actions",
+     "Mise en œuvre et régulation",
+     "Évaluation : bilan annuel au CA"
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "UNE FICHE ACTION",
+    "title": "Pas à pas",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Constat chiffré (par exemple : 12 % des élèves de 4e ont plus de 10 demi-journées d'absence non justifiées).",
+     "Objectif mesurable, public, responsable, partenaires.",
+     "Calendrier, moyens, indicateurs, date du bilan."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE VOLET ÉDUCATIF",
+    "title": "Domaines et indicateurs",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Climat scolaire : évolution des incidents, enquête de climat.",
+     "Assiduité : taux d'absentéisme. Citoyenneté : participation aux élections.",
+     "Santé, familles, internat : des indicateurs propres à chaque action."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "À NE PAS CONFONDRE",
+    "title": "Projet et contrat d'objectifs",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Le contrat d'objectifs est conclu avec le recteur, parfois avec la collectivité.",
+     "C'est une obligation de moyens, pas de résultats.",
+     "Le CA l'approuve."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Coordonner, pas rédiger seul",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Impulser et coordonner le volet éducatif (C3, M1), souvent via le CESCE.",
+     "Décliner le projet en projet de service de la vie scolaire (C4).",
+     "Faire le lien entre pédagogie et éducation (C8)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 5 complète, avec quiz",
+     "et situation de jury, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🏫 Projet d'établissement : le volet éducatif\n\nLe volet éducatif est le cœur du rôle du CPE. Comment le construire ?\n\nAu programme\n• Les repères : adoption par le CA, trois à cinq ans\n• La démarche en cinq temps\n• Construire une fiche action\n• Projet d'établissement et contrat d'objectifs\n\n🎯 Le rôle du CPE\n• Impulser et coordonner le volet éducatif (C3, M1)\n• Décliner le projet en projet de service (C4)\n\n⚠️ Piège classique\nPrésenter le projet comme un catalogue d'actions, ou le CPE comme seul auteur du volet éducatif.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Quel indicateur choisirais-tu pour mesurer l'assiduité ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #projetdetablissement #volet #educatif",
+  "title": "projet-etablissement-volet-educatif"
+ },
+ {
+  "slug": "2027-01-13-conseil-de-classe-role-cpe",
+  "date": "2027-01-13",
+  "fiche": 4,
+  "style": "s12",
+  "styles": [
+   "s12",
+   "s11",
+   "s12",
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s12"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "CONSEIL DE CLASSE · FICHE 4",
+    "title": "Préparer un conseil de classe",
+    "note": "Le regard du CPE",
+    "sticker": "Instances",
+    "size": 100
+   },
+   {
+    "kind": "list",
+    "kicker": "QUI SIÈGE ?",
+    "title": "La composition",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Présidé par le chef d'établissement ou son représentant, garant de l'équité entre élèves.",
+     "Les professeurs de la classe, deux délégués des parents, deux délégués des élèves, le CPE, le PsyEN aux paliers d'orientation."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "SES ATTRIBUTIONS",
+    "title": "À quoi sert-il ?",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Vie de classe, résultats, conseils pour progresser.",
+     "Avis sur l'orientation et avis Parcoursup (fiche Avenir).",
+     "En cas de désaccord, le chef d'établissement décide."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "AVANT LE CONSEIL",
+    "title": "La préparation du CPE",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Avec les AED : bilan des absences, retards, punitions, passages à l'infirmerie.",
+     "Rencontrer les délégués élèves pour préparer le bilan de la classe.",
+     "Échanger avec le professeur principal sur les élèves en difficulté."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "PENDANT ET APRÈS",
+    "title": "Une parole factuelle et éducative",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Pendant : des faits observables, pas de jugement sur la personne.",
+     "Après : recevoir élèves et familles concernés, suivre les décisions (contrat, tutorat, PPRE, rendez-vous avec le PsyEN)."
+    ]
+   },
+   {
+    "kind": "scene",
+    "kicker": "SITUATION DE JURY",
+    "title": "Un propos blessant",
+    "lines": [
+     "Un professeur : « Kevin, de toute façon, il ne fera rien de sa vie. » Les délégués sont mal à l'aise.",
+     "Recentrer sur des faits et des pistes de progrès, puis faire un point avec les délégués sur la confidentialité."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Une parole de cadre éducatif",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "Apporter le regard vie scolaire : assiduité, comportement, engagement (C5, M3).",
+     "Rester éthique et discret (CC6), travailler avec l'équipe (C8)."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 4 complète, avec quiz",
+     "et situation de jury, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🗂️ Préparer un conseil de classe\n\nInstance incontournable de l'EPLE : que doit savoir le CPE avant d'y siéger ?\n\nAu programme\n• Qui siège et qui préside\n• Ses attributions\n• La préparation avec les AED et les délégués\n• Une situation de jury : un propos blessant\n\n🎯 Le rôle du CPE\n• Apporter une parole factuelle et éducative (C5, M3)\n• Rester éthique et discret, travailler avec l'équipe (CC6, C8)\n\n⚠️ Piège classique\nPorter un jugement sur la personne au lieu de s'en tenir aux faits.\n\n📌 Toutes celles et ceux qui préparent le concours, enregistrez ce post pour vos révisions.\n\n💬 Quelle information vie scolaire te paraît la plus utile en conseil de classe ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #conseildeclasse #eple #instances",
+  "title": "conseil-de-classe-role-cpe"
+ },
+ {
+  "slug": "2027-01-14-situation-jury-participation-cvl",
+  "date": "2027-01-14",
+  "fiche": 9,
+  "style": "s13",
+  "styles": [
+   "s13",
+   "s15",
+   "s16",
+   "s7",
+   "s9",
+   "s10",
+   "s11",
+   "s13"
+  ],
+  "slides": [
+   {
+    "kind": "cover",
+    "kicker": "SITUATION DE JURY · FICHE 9",
+    "title": "22 % de votants",
+    "note": "Que faites-vous ?",
+    "sticker": "Jury",
+    "size": 130
+   },
+   {
+    "kind": "scene",
+    "kicker": "LA SITUATION",
+    "title": "Dans votre lycée",
+    "lines": [
+     "Le taux de participation aux élections du CVL est de 22 %.",
+     "Les élus ne viennent plus aux réunions après novembre."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "1 · DIAGNOSTIQUER",
+    "title": "Comprendre le désintérêt",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Interroger les élus et quelques élèves, par questionnaire, sur les raisons du désintérêt."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "2 · DONNER DU POUVOIR RÉEL",
+    "title": "Une participation qui compte",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Des projets financés (maison des lycéens, fonds de vie lycéenne).",
+     "Une consultation effective avant chaque CA et des retours visibles des décisions."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "3 · FORMER ET ACCOMPAGNER",
+    "title": "Les élus ne sont pas seuls",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Formation des élus, référent vie lycéenne.",
+     "Des réunions sur des créneaux libérés."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "4 · COMMUNIQUER, VALORISER",
+    "title": "Rendre visible",
+    "numbered": true,
+    "small": true,
+    "lines": [
+     "Affichage, réseaux de l'établissement, compte rendu des réalisations.",
+     "Valoriser l'engagement : bulletin, Parcoursup."
+    ]
+   },
+   {
+    "kind": "list",
+    "kicker": "LE RÔLE DU CPE",
+    "title": "Compétences mobilisées",
+    "numbered": false,
+    "small": true,
+    "lines": [
+     "C6 : former à une citoyenneté participative. CC1 : faire partager les valeurs. CC10 : coopérer en équipe.",
+     "Piège : instrumentaliser les élus comme relais de l'administration."
+    ]
+   },
+   {
+    "kind": "cta",
+    "title": "Prep'CPE",
+    "lines": [
+     "La fiche 9 complète, avec quiz,",
+     "situation de jury et audio, gratuite"
+    ],
+    "url": "prep-cpe.netlify.app",
+    "note": "Lien en bio"
+   }
+  ],
+  "caption": "🎤 Situation de jury : 22 % de votants au CVL\n\nDans votre lycée, 22 % des élèves ont voté au CVL et les élus ne viennent plus aux réunions après novembre. Que faites-vous ?\n\nAu programme\n• Diagnostiquer\n• Donner du pouvoir réel\n• Former et accompagner\n• Communiquer et valoriser l'engagement\n\n🎯 Le rôle du CPE\n• Former à une citoyenneté participative (C6), faire partager les valeurs (CC1), coopérer en équipe (CC10)\n\n⚠️ Piège classique\nInstrumentaliser les élus comme relais de l'administration.\n\n📌 Entraîne-toi à voix haute, puis enregistre ce post pour tes révisions.\n\n💬 Quelle autre action proposerais-tu ? Dis-le en commentaire.\n\n👉 Lien en bio.\n\n#concourscpe #cpe2027 #prepaconcours #conseillerprincipaldeducation #viescolaire #oral #situationdejury #cvl",
+  "title": "situation-jury-participation-cvl"
+ }
+]

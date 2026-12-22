@@ -4,8 +4,8 @@ const fs = require('fs');
 const path = require('path');
 
 const logoRaw = fs.readFileSync(path.join(__dirname, 'logo.svg'), 'utf8').replace('width="46" height="46"', 'width="100%" height="100%"');
-const posts = JSON.parse(fs.readFileSync(path.join(__dirname, 'posts_carrousel.json'), 'utf8'));
-const OUT = path.join(__dirname, '..', 'posts', 'auto');
+const posts = JSON.parse(fs.readFileSync(process.env.POSTS_JSON || path.join(__dirname, 'posts_carrousel.json'), 'utf8'));
+const OUT = process.env.OUT_DIR || path.join(__dirname, '..', 'posts', 'auto');
 
 // s1 bleu (accent doré), s2 crème (accent rouge), s3 nuit (accent doré), s4 doré (accent bleu)
 const STYLES = {
