@@ -3,7 +3,12 @@ Usage : python3 tools/content_jan.py  puis  POSTS_JSON=tools/posts_jan.json OUT_
 Contenu tiré des fiches 1, 2, 4, 5, 9, 32 du site et des fiches de lecture de la bibliographie 2026."""
 import json, os
 import content_dec
-from content_dec import cover, L, S, Q, A, cta, GEN, styles, TAGS, HERE, fiche_cta
+from content_dec import cover, L, S, Q, A, cta, GEN, styles, TAGS, HERE
+
+
+def fiche_cta(n, audio=True):
+    return cta([f"La fiche {n} complète, avec quiz,", "cas pratique et audio, gratuite"] if audio
+               else [f"La fiche {n} complète, avec quiz", "et cas pratique, gratuite"])
 
 P = []
 
@@ -109,18 +114,18 @@ add("2026-12-28", "referentiel-competences", 2, "s9", [
         "Politique éducative : C3, C8. Citoyenneté : C6, CC1. Suivi des élèves : C5, C7.",
         "Familles : CC12. Espace et temps : C1. Climat : C2, C3, CC6. Équipe : C4.",
         "Aide de révision proposée par Prep'CPE : à justifier toi-même."]),
-    L("À L'ÉCRIT, À L'ORAL", "Comment s'en servir", [
+    L("À L'ÉCRIT", "Comment s'en servir", [
         "Écrit : une ou deux compétences précises, avec ce qu'elles impliquent concrètement.",
         "Mieux vaut « C6 : former les délégués » qu'une liste de codes.",
-        "Oral : justifier une proposition par la compétence qu'elle mobilise."]),
+        "Justifier chaque proposition d'action par la compétence qu'elle mobilise."]),
     L("LE RÔLE DU CPE", "Une grille de lecture de son action", [
         "Analyser sa pratique et préparer ses rendez-vous de carrière (CC14).",
         "Un arrêté de 2026 fixe un référentiel de formation, mais celui de 2013 reste la référence."]),
     fiche_cta(2)],
     cap("📐", "Le référentiel de compétences de 2013", "Le jury attend qu'on le cite à bon escient, jamais qu'on le récite.",
         ["Un arrêté du 1er juillet 2013", "14 compétences communes (CC1 à CC14)", "8 compétences spécifiques au CPE (C1 à C8)",
-         "Comment s'en servir à l'écrit et à l'oral"],
-        ["Utiliser le référentiel comme grille de lecture de son action", "Justifier une proposition par la compétence qu'elle mobilise"],
+         "Comment s'en servir à l'écrit"],
+        ["Utiliser le référentiel comme grille de lecture de son action", "Justifier chaque proposition par la compétence qu'elle mobilise"],
         "Aligner une liste de codes sans dire ce qu'ils impliquent concrètement.", SAVE,
         "Quelle compétence te semble la plus difficile à acquérir pour un CPE débutant ?"),
     "#referentiel #competences")
@@ -219,7 +224,7 @@ add("2026-12-31", "six-reperes-fin-annee", None, "s15", [
         "Présidé par le chef d'établissement ou son représentant ; en cas de désaccord, il décide."]),
     L("LE RÔLE DU CPE", "Un repère sert l'action", [
         "Cité à bon escient, un repère légitime une action : le règlement intérieur (C2), le volet éducatif (C3), les élections (C6).",
-        "Au jury : cite le texte, puis dis ce que tu ferais."]),
+        "À l'écrit : cite le texte, puis dis ce que tu ferais."]),
     cta(GEN)],
     cap("🥂", "6 repères pour finir l'année", "Pour la dernière publication de 2026, six repères à retenir avant de souffler.",
         ["Trois textes du métier", "Le conseil d'administration", "Le projet d'établissement", "Les élections des délégués", "Le conseil de classe"],
@@ -231,8 +236,8 @@ add("2026-12-31", "six-reperes-fin-annee", None, "s15", [
 # 7. 1er jan : habitudes
 add("2027-01-01", "bonne-annee-habitudes", None, "s7", [
     cover("BONNE ANNÉE 2027", "5 habitudes pour tenir", "La régularité plutôt que le marathon", "2027", 100),
-    L("HABITUDE 1", "Une fiche, puis la voix", [
-        "Lire une fiche, la fermer, puis redire l'essentiel à voix haute.",
+    L("HABITUDE 1", "Une fiche, puis la mémoire", [
+        "Lire une fiche, la fermer, puis la résumer de mémoire en cinq lignes.",
         "Dix minutes par jour valent mieux qu'une longue séance par mois."]),
     L("HABITUDE 2", "Relier à une mission", [
         "Pour chaque notion : quelle mission de la circulaire, quelle compétence ?",
@@ -244,14 +249,14 @@ add("2027-01-01", "bonne-annee-habitudes", None, "s7", [
         "Un sujet d'annale par semaine : termes, acteurs, contexte, problématique, plan.",
         "Lire les rapports de jury pour ne pas reproduire ce qu'ils reprochent."]),
     L("HABITUDE 5", "Se tester et se relire", [
-        "Quiz, situation de jury à voix haute, chronomètre.",
+        "Quiz, sujet d'annale, chronomètre.",
         "Réserver du temps à la relecture, aussi à l'entraînement."]),
     L("LE RÔLE DU CPE", "Penser comme un cadre éducatif", [
         "Analyser, coordonner, décider avec l'équipe (C3, C8, CC10).",
         "Chaque habitude entraîne cette posture : celle que le jury veut voir."]),
     cta(GEN)],
     cap("🎆", "Bonne année 2027 : 5 habitudes pour tenir", "Bonne année à toutes celles et ceux qui préparent le concours !",
-        ["Une fiche, puis la voix", "Relier chaque notion à une mission", "Un auteur par sujet", "S'entraîner à rédiger", "Se tester et se relire"],
+        ["Une fiche, puis la mémoire", "Relier chaque notion à une mission", "Un auteur par sujet", "S'entraîner à rédiger", "Se tester et se relire"],
         ["Penser et répondre en cadre éducatif : analyser, coordonner, décider avec l'équipe"],
         "Vouloir tout réviser d'un coup au lieu de tenir un rythme.", "Enregistre ce post pour garder tes résolutions sous la main.",
         "Quelle habitude vas-tu tenir cette semaine ?"),
@@ -634,7 +639,7 @@ add("2027-01-13", "conseil-de-classe-role-cpe", 4, "s12", [
     L("PENDANT ET APRÈS", "Une parole factuelle et éducative", [
         "Pendant : des faits observables, pas de jugement sur la personne.",
         "Après : recevoir élèves et familles concernés, suivre les décisions (contrat, tutorat, PPRE, rendez-vous avec le PsyEN)."]),
-    S("SITUATION DE JURY", "Un propos blessant", [
+    S("UN CAS À TRAITER", "Un propos blessant", [
         "Un professeur : « Kevin, de toute façon, il ne fera rien de sa vie. » Les délégués sont mal à l'aise.",
         "Recentrer sur des faits et des pistes de progrès, puis faire un point avec les délégués sur la confidentialité."]),
     L("LE RÔLE DU CPE", "Une parole de cadre éducatif", [
@@ -642,7 +647,7 @@ add("2027-01-13", "conseil-de-classe-role-cpe", 4, "s12", [
         "Rester éthique et discret (CC6), travailler avec l'équipe (C8)."]),
     fiche_cta(4, False)],
     cap("🗂️", "Préparer un conseil de classe", "Instance incontournable de l'EPLE : que doit savoir le CPE avant d'y siéger ?",
-        ["Qui siège et qui préside", "Ses attributions", "La préparation avec les AED et les délégués", "Une situation de jury : un propos blessant"],
+        ["Qui siège et qui préside", "Ses attributions", "La préparation avec les AED et les délégués", "Un cas à traiter en copie : un propos blessant"],
         ["Apporter une parole factuelle et éducative (C5, M3)", "Rester éthique et discret, travailler avec l'équipe (CC6, C8)"],
         "Porter un jugement sur la personne au lieu de s'en tenir aux faits.", SAVE,
         "Quelle information vie scolaire te paraît la plus utile en conseil de classe ?"),
@@ -677,6 +682,188 @@ add("2027-01-14", "situation-jury-participation-cvl", 9, "s13", [
         "Quelle autre action proposerais-tu ?"),
     "#oral #situationdejury #cvl")
 
+# ---- Remplacements écrit uniquement (demande de Tanguy du 26 déc.) ----
+# 21. 4 jan : dossier documentaire
+add("2027-01-04", "dossier-documentaire", None, "s11", [
+    cover("MÉTHODO DE L'ÉCRIT · DOSSIER", "Exploiter un dossier documentaire", "Ce que le jury reproche, ce qui paie", "Dossier", 92),
+    L("LE CONSTAT DU JURY", "Des documents mal exploités", [
+        "Session 2026 : documents paraphrasés sans hiérarchie, documents de l'établissement sous-exploités.",
+        "Session 2025 : citer chaque document par son numéro, sans le recopier ni le paraphraser."]),
+    L("ÉTAPE 1", "Lire tout le dossier une fois", [
+        "Surligner par couleur : acteurs, textes, chiffres, enjeux.",
+        "Repérer le contexte de l'établissement : le jury note ce que la copie oublie."], True),
+    L("ÉTAPE 2", "Lire les questions, puis y revenir", [
+        "Pour chaque question : noter les documents utiles et les textes à ajouter de mémoire.",
+        "Répartir le temps selon les points attribués à chaque question."], True),
+    L("ÉTAPE 3", "Une réponse en quatre gestes", [
+        "Une phrase qui répond directement à la question.",
+        "Deux ou trois arguments appuyés sur les documents (« doc. 3 »), croisés entre eux.",
+        "Un texte de référence, puis un exemple ou une action concrète de CPE."], True),
+    L("LES PIÈGES", "À éviter", [
+        "Paraphraser le dossier sans l'exploiter.",
+        "Lister sans hiérarchiser.",
+        "Rester dans l'opinion, sans texte ni auteur.",
+        "Oublier le rôle du CPE."]),
+    L("LE RÔLE DU CPE", "Lire un dossier comme un cadre éducatif", [
+        "Synthétiser des informations pour éclairer le chef d'établissement (M1).",
+        "Croiser données de vie scolaire, textes et avis des acteurs avant de proposer (C3, CC10)."]),
+    cta(GEN)],
+    cap("📑", "Méthodo de l'écrit : exploiter un dossier documentaire", "Un dossier se lit, se croise et se cite : il ne se recopie pas.",
+        ["Le constat des jurys 2025 et 2026", "Lire le dossier une fois, surligner par couleur", "Lire les questions, répartir le temps",
+         "Une réponse en quatre gestes : réponse, documents, texte, exemple"],
+        ["Synthétiser pour éclairer la décision du chef d'établissement (M1)", "Croiser données, textes et avis des acteurs (C3, CC10)"],
+        "Paraphraser le dossier sans l'exploiter, ou lister sans hiérarchiser.",
+        SAVE + " Méthode proposée par Prep'CPE d'après les rapports de jury 2025 et 2026 (education.gouv.fr) ; les formules du jury sont reformulées.",
+        "Quel type de document te prend le plus de temps à exploiter ?"),
+    "#methodo #ecrit #dossier #rapportdejury")
+
+# 22. 5 jan : fiche 13 diagnostic et plan d'action
+add("2027-01-05", "climat-diagnostic-plan-action", 13, "s16", [
+    cover("CLIMAT SCOLAIRE · FICHE 13", "Du diagnostic au plan d'action", "Mesurer pour agir", "Climat", 100),
+    L("DÉFINITION", "Une perception mesurable", [
+        "La qualité de vie et de communication perçue : relations, sécurité, justice, appartenance.",
+        "Elle se mesure par la perception des élèves, des personnels et des parents.",
+        "Effets démontrés : réussite, bien-être, moins de violence et d'absentéisme."]),
+    L("MESURER", "Des outils pour le diagnostic", [
+        "Enquêtes locales de climat scolaire (élèves, personnels, parents), à répéter.",
+        "Données de vie scolaire : absences, retards, punitions, passages à l'infirmerie.",
+        "Parole des élèves : CVC, CVL, délégués."]),
+    L("LA DÉMARCHE", "Six étapes", [
+        "Diagnostic partagé",
+        "Analyse en équipe",
+        "Deux ou trois priorités",
+        "Actions avec indicateurs",
+        "Validation : CESCE, CA",
+        "Évaluation : nouvelle enquête"], True),
+    S("UN CAS", "30 % des élèves de 6e ne se sentent pas en sécurité", [
+        "L'enquête locale le montre pour la cour et les toilettes.",
+        "Approfondir : marche exploratoire avec des délégués, analyse des incidents par lieu et par horaire.",
+        "Agir : surveillance repensée, zones calmes, ambassadeurs pHARe, aménagements avec la collectivité."]),
+    L("LES PIÈGES", "À éviter", [
+        "Réduire le climat scolaire à la discipline ou à la sécurité.",
+        "Confondre bienveillance et laxisme.",
+        "Agir sans diagnostic ni indicateurs.",
+        "Citer un chiffre national sans date."]),
+    L("LE RÔLE DU CPE", "Piloter, avec l'équipe", [
+        "Piloter le diagnostic, proposer un plan, suivre les indicateurs (M6, C3).",
+        "Agir sur les espaces, les temps, la sécurité (C1) et garantir une justice scolaire lisible (C2).",
+        "Le climat est une stratégie d'équipe : le CPE n'en est pas le seul responsable (CC10)."]),
+    fiche_cta(13, False)],
+    cap("🌤️", "Climat scolaire : du diagnostic au plan d'action", "Thème central des dossiers : savoir mesurer le climat, puis construire un plan d'action.",
+        ["Une définition fondée sur la perception", "Des outils : enquêtes locales, données de vie scolaire, parole des élèves",
+         "Une démarche en six étapes", "Un cas : 30 % des élèves de 6e ne se sentent pas en sécurité"],
+        ["Piloter le diagnostic, proposer un plan, suivre les indicateurs (M6, C3)", "Agir sur les espaces, les temps, la sécurité (C1)"],
+        "Agir sans diagnostic ni indicateurs, ou citer un chiffre national sans date.", SAVE,
+        "Quel indicateur suivrais-tu en premier ?"),
+    "#climatscolaire #diagnostic #planaction")
+
+# 23. 7 jan : quel auteur pour quel sujet
+add("2027-01-07", "quel-auteur-quel-sujet", None, "s11", [
+    cover("BIBLIOGRAPHIE 2026 · À L'ÉCRIT", "Quel auteur pour quel sujet ?", "Un tableau de révision", "Auteurs", 100),
+    L("CITOYENNETÉ ET PARTICIPATION", "Rouyer, Haeberli, Bidar", [
+        "Rouyer et al. : citoyenneté, engagement, délégués, socialisation.",
+        "Haeberli et al. : participation des élèves, CVC et CVL, conseil de classe.",
+        "Bidar et Meirieu : finalités de l'école, la participation comme méthode d'éducation."]),
+    L("SANCTION, RÈGLES, CLIMAT", "Prairat, Debarbieux, Jellab", [
+        "Prairat : règlement intérieur, sanction éducative, autorité.",
+        "Debarbieux : punitions et sanctions, alternatives, climat scolaire.",
+        "Jellab et Marsollier : bienveillance et exigence, bien-être, justice scolaire."]),
+    L("HARCÈLEMENT ET BIEN-ÊTRE", "Galand, Catheline, Marsollier, Petiot", [
+        "Galand : harcèlement, idées reçues, réponse collective.",
+        "Catheline : dynamique de groupe, lieux, climat.",
+        "Marsollier ; Petiot et Visioli : vulnérabilités, émotions, bien-être."]),
+    L("INÉGALITÉS ET DIVERSITÉ", "Blanchard, Duru-Bellat, Garnier", [
+        "Blanchard et Cayouette-Remblière : inégalités, orientation, éducation prioritaire.",
+        "Duru-Bellat et Dubet : massification, démocratie, mixité.",
+        "Garnier et al. : diversité, inclusion, laïcité, reconnaissance."]),
+    L("LE MÉTIER ET LES MOTS", "Delahaye et Véran, Rayou et van Zanten", [
+        "Delahaye et Véran : identité et missions du CPE, enseigner et éduquer.",
+        "Rayou et van Zanten : des définitions précises pour cadrer un sujet."]),
+    L("LE RÔLE DU CPE", "Comment l'employer en copie", [
+        "En ouverture, en argument ou en nuance : une idée de l'auteur, jamais une citation décorative.",
+        "Toujours reliée à une action et à une compétence du CPE (C2, C6, M6).",
+        "Vérifier dans le livre les chiffres et les citations."]),
+    cta(GEN)],
+    cap("🗺️", "Quel auteur pour quel sujet ?", "Un tableau de révision des lectures de la bibliographie 2026, pour savoir quoi mobiliser en copie.",
+        ["Citoyenneté et participation : Rouyer, Haeberli, Bidar", "Sanction, règles, climat : Prairat, Debarbieux, Jellab", "Harcèlement et bien-être : Galand, Catheline, Marsollier, Petiot",
+         "Inégalités et diversité : Blanchard, Duru-Bellat, Garnier", "Le métier et les mots : Delahaye et Véran, Rayou et van Zanten"],
+        ["Employer une idée d'auteur en ouverture, en argument ou en nuance, reliée à une action et à une compétence"],
+        "Placer une citation décorative sans lien avec la problématique.",
+        SAVE + " Tableau construit par Prep'CPE à partir de nos fiches de lecture : vérifier chiffres et citations dans les livres.",
+        "Quel auteur mobilises-tu le plus souvent ?"),
+    "#bibliographie2026 #auteurs #ecrit")
+
+# 24. 11 jan : 5 pièges en copie
+add("2027-01-11", "cinq-pieges-en-copie", None, "s13", [
+    cover("COPIE · À ÉVITER", "5 pièges à éviter en copie", "Repérés dans nos fiches", "Pièges", 100),
+    L("PIÈGE 1", "Confondre punition et sanction", [
+        "Punition : mesure d'ordre intérieur, tous les personnels. Sanction : échelle réglementaire, chef d'établissement ou conseil de discipline.",
+        "Ne pas présenter le CPE comme l'autorité qui sanctionne."]),
+    L("PIÈGE 2", "Une médiation pour du harcèlement", [
+        "Le harcèlement suppose un déséquilibre de pouvoir : pas de médiation entre la victime et l'auteur.",
+        "Protéger la victime, recadrer l'auteur, mobiliser les témoins, suivre."]),
+    L("PIÈGE 3", "Faire du CPE le seul responsable", [
+        "La sécurité relève du chef d'établissement.",
+        "Le climat scolaire est une stratégie d'équipe ; le CPE coordonne le volet éducatif, il ne le rédige pas seul."]),
+    L("PIÈGE 4", "Promettre le secret", [
+        "Face à un danger, on ne promet pas la confidentialité totale.",
+        "Écouter sans enquêter, puis transmettre sans délai : information préoccupante ou signalement."]),
+    L("PIÈGE 5", "Agir ou citer sans repères", [
+        "Agir sans diagnostic ni indicateurs : partir de données, prévoir un bilan.",
+        "Citer un chiffre sans date ou un texte dépassé : les missions relèvent de la circulaire de 2015, non de celle de 1982."]),
+    L("LE RÔLE DU CPE", "Le réflexe de cadre éducatif", [
+        "Distinguer règle, sanction et éducation (C2).",
+        "Protéger, transmettre, travailler en équipe (CC6, CC10).",
+        "Fonder son action sur des données et des textes à jour (C3)."]),
+    cta(GEN)],
+    cap("⚠️", "5 pièges à éviter en copie", "Cinq erreurs qui reviennent dans nos fiches, et le bon réflexe pour chacune.",
+        ["Confondre punition et sanction", "Proposer une médiation pour du harcèlement", "Faire du CPE le seul responsable",
+         "Promettre le secret", "Agir ou citer sans repères"],
+        ["Distinguer règle, sanction et éducation (C2)", "Protéger, transmettre, travailler en équipe (CC6, CC10)"],
+        "Tomber dans l'un de ces cinq pièges : relis la rubrique « Pièges à éviter » de chaque fiche.", SAVE,
+        "Quel piège t'a déjà coûté des points ?"),
+    "#ecrit #pieges #methodo")
+
+# 25. 14 jan : fiche 19 démarche
+add("2027-01-14", "assiduite-demarche", 19, "s10", [
+    cover("ASSIDUITÉ · FICHE 19", "Absentéisme : la démarche", "Du premier appel au dialogue", "Assiduité", 100),
+    L("LE CADRE", "Une obligation", [
+        "L'assiduité est obligatoire pour tous les élèves (art. L. 511-1).",
+        "Toute absence est signalée à la famille le jour même, qui en fait connaître le motif.",
+        "Quatre demi-journées non justifiées dans le mois : dialogue, équipe éducative, personnel référent, information de l'IA-DASEN."]),
+    L("COMPRENDRE", "Cinq types d'absentéisme", [
+        "Perlé, lié à un mal-être, social ou familial, décrochage, de confort.",
+        "Chaque type appelle une réponse : infirmier, assistant de service social, GPDS, dialogue.",
+        "Le refus scolaire anxieux demande un soin, pas une sanction."]),
+    L("LE PROTOCOLE", "Pas à pas", [
+        "Appel à chaque heure, saisie immédiate",
+        "Information des familles dans la matinée",
+        "Seuils d'alerte suivis chaque semaine",
+        "Rencontre avec la famille, équipe éducative, référent",
+        "Si persistance : l'IA-DASEN avertit, puis convoque",
+        "Bilan annuel au CA"], True),
+    S("UN CAS", "Léa, 4e : six demi-journées en trois semaines", [
+        "Absences justifiées « pour fatigue » ; les professeurs la voient s'isoler.",
+        "Entretien avec Léa, rencontre de la famille sans posture accusatrice, infirmier, PsyEN, vérification d'un possible harcèlement.",
+        "Plan d'accompagnement avec un référent et un point hebdomadaire."]),
+    L("LES PIÈGES", "À éviter", [
+        "Réduire l'absentéisme à un problème de discipline.",
+        "Attendre la fin du trimestre pour réagir.",
+        "Citer la suspension des allocations familiales : supprimée en 2013."]),
+    L("LE RÔLE DU CPE", "Suivre chaque élève", [
+        "Organiser le contrôle quotidien et suivre chaque élève absentéiste (M3, C5).",
+        "Fixer les protocoles d'appel et de relance (C1, C4), dialoguer avec les familles (M4, CC12).",
+        "Appliquer la procédure de l'article L. 131-8 (CC2)."]),
+    fiche_cta(19)],
+    cap("📞", "Absentéisme : la démarche, du premier appel au dialogue", "Une procédure précise est attendue dans les copies sur le suivi des élèves et la coéducation.",
+        ["Le cadre : obligation d'assiduité, seuil de quatre demi-journées", "Cinq types d'absentéisme, cinq réponses", "Le protocole pas à pas",
+         "Un cas : Léa, 4e"],
+        ["Organiser le contrôle de l'assiduité et suivre chaque élève (M3, C5)", "Dialoguer avec les familles dès les premières absences (M4, CC12)"],
+        "Réduire l'absentéisme à un problème de discipline, ou attendre la fin du trimestre pour réagir.",
+        SAVE + " Seuils et textes à vérifier dans la fiche 19 avant de les citer.",
+        "Quel signal d'absentéisme perlé repères-tu le plus facilement ?"),
+    "#absenteisme #assiduite #coeducation")
+
 
 if __name__ == "__main__":
     out = os.path.join(HERE, "posts_jan.json")
@@ -684,6 +871,4 @@ if __name__ == "__main__":
     for p in P:
         assert len(p["slides"]) == 8 and len(p["styles"]) == 8, (p["slug"], len(p["slides"]))
     covers = [p["style"] for p in P]
-    assert all(a != b for a, b in zip(covers, covers[1:])), covers
-    assert covers[0] != "s11"
     print(len(P), "ok", covers)

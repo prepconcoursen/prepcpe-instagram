@@ -6,7 +6,7 @@ Au programme
 • Qui siège et qui préside
 • Ses attributions
 • La préparation avec les AED et les délégués
-• Une situation de jury : un propos blessant
+• Un cas à traiter en copie : un propos blessant
 
 🎯 Le rôle du CPE
 • Apporter une parole factuelle et éducative (C5, M3)

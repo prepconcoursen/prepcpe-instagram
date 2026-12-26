@@ -3,7 +3,7 @@
 Bonne année à toutes celles et ceux qui préparent le concours !
 
 Au programme
-• Une fiche, puis la voix
+• Une fiche, puis la mémoire
 • Relier chaque notion à une mission
 • Un auteur par sujet
 • S'entraîner à rédiger

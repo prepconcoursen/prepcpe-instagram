@@ -6,11 +6,11 @@ Au programme
 • Un arrêté du 1er juillet 2013
 • 14 compétences communes (CC1 à CC14)
 • 8 compétences spécifiques au CPE (C1 à C8)
-• Comment s'en servir à l'écrit et à l'oral
+• Comment s'en servir à l'écrit
 
 🎯 Le rôle du CPE
 • Utiliser le référentiel comme grille de lecture de son action
-• Justifier une proposition par la compétence qu'elle mobilise
+• Justifier chaque proposition par la compétence qu'elle mobilise
 
 ⚠️ Piège classique
 Aligner une liste de codes sans dire ce qu'ils impliquent concrètement.
