@@ -69,7 +69,7 @@ add("2027-01-03", "quiz-metier-et-instances", None, "s9", [
 
 # ---------------- 4 janvier : le conseil d'administration (fiche 4) ----------------
 add("2027-01-04", "conseil-administration", 4, "s12", [
-    cover("EPLE · FICHE 4", "Le conseil d'administration", "Qui y siège, ce qu'il décide", "CA", 100),
+    cover("EPLE · FICHE 4", "Le conseil d'administration", "Qui y siège, ce qu'il décide", "CA", 80),
     L("QUI SIÈGE", "Un conseil tripartite", [
         "Un tiers de membres de droit : administration, collectivités, personnalités qualifiées.",
         "Un tiers de représentants des personnels.",
